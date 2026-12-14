@@ -797,18 +797,18 @@ S2,28,Surgical WAM (2026; P),R5,5c,Safety signal from the system,not reported,,,
 S2,28,Surgical WAM (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
 S2,28,Surgical WAM (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
 S2,28,Surgical WAM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,29,KineState-SWAM (2026; P),R1,1a,Robot action as input,no,the model generates joint trajectories,zhou2026kinestate,arXiv:2611.28871v1,p. 1
+S2,29,KineState-SWAM (2026; P),R1,1a,Robot action as input,yes,joint trajectories condition the video; video scored under ground-truth actions as well as under actions predicted by the model,zhou2026kinestate,arXiv:2611.28871v1,"p. 6, Table 1"
 S2,29,KineState-SWAM (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,29,KineState-SWAM (2026; P),R2,2a,Deformation,not reported,supervision weighted near instrument working regions; deformation not reported as a result,zhou2026kinestate,arXiv:2611.28871v1,p. 1
+S2,29,KineState-SWAM (2026; P),R2,2a,Deformation,yes,tissue deformation near the instruments stated qualitatively against reference sequences; not measured,zhou2026kinestate,arXiv:2611.28871v1,"p. 8, Fig. 4"
 S2,29,KineState-SWAM (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,29,KineState-SWAM (2026; P),R2,2e,Tissue response measured,not reported,,,,
+S2,29,KineState-SWAM (2026; P),R2,2e,Tissue response measured,yes,perceptual error (LPIPS) restricted to interaction regions with instrument masks excluded: 0.227 to 0.144 with interaction-aware weighting,zhou2026kinestate,arXiv:2611.28871v1,"p. 9, Fig. 6"
 S2,29,KineState-SWAM (2026; P),R3,3a,Endoscopic images as output,yes,,zhou2026kinestate,arXiv:2611.28871v1,p. 6
 S2,29,KineState-SWAM (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"SSIM, PSNR, LPIPS, FVD, FID on held-out ex vivo cholecystectomy clips",zhou2026kinestate,arXiv:2611.28871v1,"p. 6, Table"
-S2,29,KineState-SWAM (2026; P),R4,4a,Start from a chosen state,not reported,,,,
-S2,29,KineState-SWAM (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,29,KineState-SWAM (2026; P),R4,4a,Start from a chosen state,recorded frames,rollout starts from an initial recorded observation and robot configuration,zhou2026kinestate,arXiv:2611.28871v1,p. 3
+S2,29,KineState-SWAM (2026; P),R4,4b,Different actions or conditions from one state,yes,three clipping positions and three traction directions generated for one scene,zhou2026kinestate,arXiv:2611.28871v1,"p. 7, Fig. 5"
 S2,29,KineState-SWAM (2026; P),R4,4c,Failure states produced,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R5,5b,Damage signal from the system,not reported,,,,

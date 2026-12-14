@@ -48,7 +48,7 @@
 8. Evidence of a host simulator is not credited to a learned model; for models learned from simulator data, entries refer to the learned model.
 9. A phenomenon rated only together with others (for example an "environment response" score) is recorded under 2e and not under 2a–2d.
 
-The grouping of items under the six requirements is that of the article. The entries were recorded from the versions listed in `source_version`, read in December 2026. The five rows added by the final search of December 2026 (SurgGenesis, SAGA, ColonoWorld, SlipWM, SurgReact) were recorded in the same month under the same rules.
+The grouping of items under the six requirements is that of the article. The entries were recorded from the versions listed in `source_version`, read in December 2026. The five rows added by the final search of December 2026 (SurgGenesis, SAGA, ColonoWorld, SlipWM, SurgReact) were recorded in the same month under the same rules. The row of KineState-SWAM was read again in full in the same month and five of its entries were corrected (1a, 2a, 2e, 4a, 4b).
 
 ## Counts used in the article
 
