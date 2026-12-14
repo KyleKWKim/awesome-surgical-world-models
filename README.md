@@ -8,7 +8,7 @@ The article reviews physics-based surgical simulators, world models in general r
 
 ## At a glance
 
-**Role map.** Seven roles a world model can play in robot learning, with representative general-robotics results (top) and the surgical systems that hold each role (middle and bottom). Hatched cells are roles that no surgical system had filled as of November 2026.
+**Role map.** Seven roles a world model can play in robot learning, with representative general-robotics results (top) and the surgical systems that hold each role (middle and bottom). Hatched cells are roles that no surgical system had filled as of December 2026.
 
 ![Role map of world models in robot learning](figures/role_map.png)
 
@@ -34,7 +34,7 @@ The episode schema, acquisition tiers, and hardware-in-the-loop cycle are drawn 
 
 ## Cut-off date and updates
 
-The inventory in the article is dated **November 2026**. Systems and datasets that appear after that date are added to the tables here and recorded in `CHANGELOG.md`; the requirements, the role map, and the gates of the article are the fixed criteria against which they are read. The first commit of this repository (2026-11-25, `v1.0-submission` in `CHANGELOG.md`) holds the files that accompany the submitted manuscript.
+The inventory in the article is dated **December 2026**, the month of the final literature search. Systems and datasets that appear after that date are added to the tables here and recorded in `CHANGELOG.md`; the requirements, the role map, and the gates of the article are the fixed criteria against which they are read. The first commit of this repository (2026-11-25, `v1.0-submission` in `CHANGELOG.md`) holds the files that accompany the submitted manuscript.
 
 Corrections and additions are welcome through issues or pull requests. Please include a citable source for any number.
 
