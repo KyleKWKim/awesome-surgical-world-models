@@ -2,6 +2,18 @@
 
 Additions and corrections to the literature tables, the role map, and the schema, newest first.
 
+## v3, 2026-12-14 (final literature search, December 2026)
+
+- **Search.** The search was run again in December 2026 in arXiv (through alphaXiv), PubMed, and by web search, with the terms of the article, and its results were compared with the rows of S1 to S3. This is the final search; the inventory is dated December 2026.
+- **S2, five rows added (30 to 35).** SurgGenesis (arXiv 2611.32054) and SAGA (arXiv 2611.37029) under pseudo-action conditioning; ColonoWorld (arXiv 2611.30372) and SlipWM (arXiv 2612.08226) as navigation rows outside the manipulation scope; SurgReact (arXiv 2611.39936), already cited in the article, as a data generator. All five are preprints.
+- **Requirement items.** 95 entries added (931 in all); the rows of S2 are renumbered in table order and no earlier entry is changed. Counts over the 35 rows: 1a 15; 1b 10; 1c 9 (all three in 8); 2a 9; 2b 1; 2c 0; 2d 0; 2e 6; 3a 28; 3b 21; 4a 1 and 25 from recorded frames or states; 4b 12; 4c 3; 5a 7; 5b 0; 5c 2; 6a 1; 6b 2; 6c 5.
+- **6a is no longer empty.** SlipWM scores the predicted advance of a robotic colonoscope tip against an electromagnetic tracker (OpenRC, a folder of Open-H; two colon phantoms). It is a navigation row and measures no tissue response; no row on surgical manipulation holds 6a.
+- **S2 note.** Tissue response is measured in six rows (SurgReact added, by point tracking and against estimated geometry).
+- **S3.** TACTUS (arXiv 2611.31956) added as an annotation set (note c). The note on measured state is limited to surgical manipulation and names the tracked colonoscope folder of Open-H.
+- **Not added.** A procedural gastrointestinal-tract simulator for depth estimation (arXiv 2612.06937; no manipulation or tissue physics) and SHARP (arXiv 2612.06973; a policy method in SurRoL, not an environment) were read and left out of S1. Version 3 of the Open-H paper (arXiv 2604.21017v3) gives the same totals as before.
+- **Absence statements.** The three statements of the article were checked against the results of this search and stand.
+- `tables/supplementary_tables_S1-S4.pdf` has not been rebuilt for this change.
+
 ## v2, 2026-12-04 (requirement items in place of ratings)
 
 - **Requirement items (Supplementary File S2).** The three-level ratings of R1–R6 (met, partially met, not met) are replaced by 19 items that can each be checked against a source, recorded for every row of S1 and S2 with the page of the version read (`tables/requirement_items.csv`; definitions and recording rules in `tables/requirement_items.md`). All 55 sources were downloaded and searched again for this purpose.
