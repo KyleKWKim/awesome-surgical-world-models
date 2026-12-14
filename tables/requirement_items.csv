@@ -16,7 +16,7 @@ S1,1,dVRL (2019),R5,5a,Success or task signal from the system,by construction,co
 S1,1,dVRL (2019),R5,5b,Damage signal from the system,no,no tissue represented,,,
 S1,1,dVRL (2019),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,1,dVRL (2019),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,1,dVRL (2019),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,1,dVRL (2019),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,1,dVRL (2019),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,reach and pick policies run on the dVRK; suction and debris removal in a recreated scene,richter2019dvrl,arXiv:1903.02090v2,pp. 4-5
 S1,2,AMBF (2019) + suturing env.(2022),R1,1a,Robot action as input,by construction,joint and Cartesian control of the simulated dVRK,munawar2022suturing,publisher or repository PDF,p. 3
 S1,2,AMBF (2019) + suturing env.(2022),R1,1b,Closed-loop use in the system,not reported,platform for learning and practice; no policy trained in the sources,,,
@@ -35,7 +35,7 @@ S1,2,AMBF (2019) + suturing env.(2022),R5,5a,Success or task signal from the sys
 S1,2,AMBF (2019) + suturing env.(2022),R5,5b,Damage signal from the system,no,no tissue represented,,,
 S1,2,AMBF (2019) + suturing env.(2022),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,2,AMBF (2019) + suturing env.(2022),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,2,AMBF (2019) + suturing env.(2022),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,2,AMBF (2019) + suturing env.(2022),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,2,AMBF (2019) + suturing env.(2022),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,3,UnityFlexML (2020),R1,1a,Robot action as input,by construction,Cartesian end-effector control,tagliabue2020unityflexml,publisher or repository PDF,p. 2
 S1,3,UnityFlexML (2020),R1,1b,Closed-loop use in the system,yes,PPO,tagliabue2020unityflexml,publisher or repository PDF,p. 1
@@ -54,7 +54,7 @@ S1,3,UnityFlexML (2020),R5,5a,Success or task signal from the system,by construc
 S1,3,UnityFlexML (2020),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,3,UnityFlexML (2020),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,3,UnityFlexML (2020),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,3,UnityFlexML (2020),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,3,UnityFlexML (2020),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,3,UnityFlexML (2020),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"dVRK: reach 25 of 25, grasp 9 of 25",tagliabue2020unityflexml,publisher or repository PDF,p. 5
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R1,1a,Robot action as input,by construction,dVRK action space,xu2021surrol,arXiv:2108.13035v1,p. 3
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R1,1b,Closed-loop use in the system,yes,"HER, HER with demonstrations",xu2021surrol,arXiv:2108.13035v1,p. 5
@@ -73,7 +73,7 @@ S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R5,5a,Success or 
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,four tasks run on the real dVRK; NeedlePick 43 of 50 (86%) with physical grasping,xu2021surrol,arXiv:2108.13035v1,"p. 7, Table IV"
 S1,5,SurgVLA-Bench (2026),R1,1a,Robot action as input,by construction,robot actions of the SurRoL interface,sun2026surgvlabench,arXiv:2606.29247v1,p. 5
 S1,5,SurgVLA-Bench (2026),R1,1b,Closed-loop use in the system,yes,VLA policies evaluated in the simulator,sun2026surgvlabench,arXiv:2606.29247v1,p. 6
@@ -92,7 +92,7 @@ S1,5,SurgVLA-Bench (2026),R5,5a,Success or task signal from the system,by constr
 S1,5,SurgVLA-Bench (2026),R5,5b,Damage signal from the system,no,no tissue represented,,,
 S1,5,SurgVLA-Bench (2026),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,5,SurgVLA-Bench (2026),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,5,SurgVLA-Bench (2026),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,5,SurgVLA-Bench (2026),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,5,SurgVLA-Bench (2026),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,6,LapGym (2023),R1,1a,Robot action as input,by construction,pivoted laparoscopic instrument motion,scheikl2023lapgym,arXiv:2302.09606v1,p. 5
 S1,6,LapGym (2023),R1,1b,Closed-loop use in the system,yes,RL from states and images,scheikl2023lapgym,arXiv:2302.09606v1,p. 17
@@ -111,7 +111,7 @@ S1,6,LapGym (2023),R5,5a,Success or task signal from the system,by construction,
 S1,6,LapGym (2023),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,6,LapGym (2023),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,6,LapGym (2023),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,6,LapGym (2023),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,6,LapGym (2023),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,6,LapGym (2023),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,an earlier SOFA retraction environment of the same group transferred at 50%; not credited to LapGym,,,
 S1,7,Surgical Gym (2024),R1,1a,Robot action as input,by construction,end-effector reference positions,schmidgall2023surgicalgym,arXiv:2310.04676v2,p. 5
 S1,7,Surgical Gym (2024),R1,1b,Closed-loop use in the system,yes,RL in parallel environments,schmidgall2023surgicalgym,arXiv:2310.04676v2,p. 5
@@ -130,7 +130,7 @@ S1,7,Surgical Gym (2024),R5,5a,Success or task signal from the system,by constru
 S1,7,Surgical Gym (2024),R5,5b,Damage signal from the system,no,no tissue represented,,,
 S1,7,Surgical Gym (2024),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,7,Surgical Gym (2024),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,7,Surgical Gym (2024),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,7,Surgical Gym (2024),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,7,Surgical Gym (2024),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R1,1a,Robot action as input,by construction,dVRK joint and Cartesian control,yu2024orbitsurgical,arXiv:2404.16027v1,p. 4
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R1,1b,Closed-loop use in the system,yes,RL and imitation learning,yu2024orbitsurgical,arXiv:2404.16027v1,p. 4
@@ -149,7 +149,7 @@ S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R5,5a,Success or task signal from
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R5,5b,Damage signal from the system,no,no tissue represented,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R6,6a,Physical response checked against measurement,not reported,,,,
-S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"needle lift on the dVRK, 10 of 20 (state-based policy); other tasks replayed",yu2024orbitsurgical,arXiv:2404.16027v1,"pp. 1, 6"
 S1,9,FF-SRL (2024),R1,1a,Robot action as input,by construction,robot end-effector control,dallalba2024ffsrl,arXiv:2503.18616v2,p. 2
 S1,9,FF-SRL (2024),R1,1b,Closed-loop use in the system,yes,RL on GPU (reaching a deformable tissue),dallalba2024ffsrl,arXiv:2503.18616v2,p. 2
@@ -168,7 +168,7 @@ S1,9,FF-SRL (2024),R5,5a,Success or task signal from the system,by construction,
 S1,9,FF-SRL (2024),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,9,FF-SRL (2024),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,9,FF-SRL (2024),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,9,FF-SRL (2024),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,9,FF-SRL (2024),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,9,FF-SRL (2024),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R1,1a,Robot action as input,by construction,dVRK instruments,ou2024cressim,arXiv:2404.05888v2,p. 1
 S1,10,CRESSim / -MPM / -Neo (2024--26),R1,1b,Closed-loop use in the system,yes,RL in batched environments,ou2026cressimneo,arXiv:2608.25192v2,p. 1
@@ -187,7 +187,7 @@ S1,10,CRESSim / -MPM / -Neo (2024--26),R5,5a,Success or task signal from the sys
 S1,10,CRESSim / -MPM / -Neo (2024--26),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,10,CRESSim / -MPM / -Neo (2024--26),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,10,CRESSim / -MPM / -Neo (2024--26),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,irrigation and suction on the dVRK: 2.21 g of about 5 g remaining (human 1.90 g),ou2024suction,arXiv:2411.14622v2,p. 1
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R1,1a,Robot action as input,by construction,robotic instruments,nvidia2026medphys,NVIDIA developer blog,"blog, cholecystectomy module"
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R1,1b,Closed-loop use in the system,not reported,RL integration through Isaac Lab described; no trained policy reported,nvidia2026medphys,NVIDIA developer blog,blog
@@ -206,7 +206,7 @@ S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R5,5a,Success or 
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,12,RGB-D tetrahedralization (2026),R1,1a,Robot action as input,by construction,two robot arms under teleoperation; laparoscopic instruments,oh2026tet,arXiv:2609.25642v2,p. 1
 S1,12,RGB-D tetrahedralization (2026),R1,1b,Closed-loop use in the system,not reported,recorded grasp-and-lift trials reproduced in simulation,oh2026tet,arXiv:2609.25642v2,p. 1
@@ -225,7 +225,7 @@ S1,12,RGB-D tetrahedralization (2026),R5,5a,Success or task signal from the syst
 S1,12,RGB-D tetrahedralization (2026),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,12,RGB-D tetrahedralization (2026),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,12,RGB-D tetrahedralization (2026),R6,6a,Physical response checked against measurement,yes,landmark displacement RMSE 11.8 mm against 14.2 mm for a static prediction; front-surface depth error 1.33-1.41 mm; biofidelity not claimed,oh2026tet,arXiv:2609.25642v2,p. 1
-S1,12,RGB-D tetrahedralization (2026),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,12,RGB-D tetrahedralization (2026),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,12,RGB-D tetrahedralization (2026),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R1,1a,Robot action as input,by construction,robot end-effector actions from shape servoing,thach2023deformernet,arXiv:2305.04449v3,p. 1
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R1,1b,Closed-loop use in the system,yes,shape-servoing policy trained in simulation,thach2023deformernet,arXiv:2305.04449v3,p. 1
@@ -244,7 +244,7 @@ S1,13,DeformerNet (2022--23); DefGoalNet (2024),R5,5a,Success or task signal fro
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,13,DeformerNet (2022--23); DefGoalNet (2024),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,13,DeformerNet (2022--23); DefGoalNet (2024),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"Baxter with a laparoscopic tool; ex vivo chicken muscle, 3-D printed kidney",thach2023deformernet,arXiv:2305.04449v3,"pp. 1, 12"
 S1,14,PBD suturing + MPM tissue (2026),R1,1a,Robot action as input,by construction,robot suturing actions,mussin2026,arXiv:2607.27494v1,p. 1
 S1,14,PBD suturing + MPM tissue (2026),R1,1b,Closed-loop use in the system,yes,RL,mussin2026,arXiv:2607.27494v1,p. 1
@@ -263,7 +263,7 @@ S1,14,PBD suturing + MPM tissue (2026),R5,5a,Success or task signal from the sys
 S1,14,PBD suturing + MPM tissue (2026),R5,5b,Damage signal from the system,by construction,tissue represented,,,
 S1,14,PBD suturing + MPM tissue (2026),R5,5c,Safety signal from the system,by construction,contact computable from privileged state,,,
 S1,14,PBD suturing + MPM tissue (2026),R6,6a,Physical response checked against measurement,not reported,,,,
-S1,14,PBD suturing + MPM tissue (2026),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S1,14,PBD suturing + MPM tissue (2026),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S1,14,PBD suturing + MPM tissue (2026),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R1,1a,Robot action as input,no,"no input (Endora, MedSora); text prompt (SurGen, Bora)",cho2024surgen,arXiv:2408.14028v3,p. 2
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -282,7 +282,7 @@ S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R5,5a,Success or 
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R1,1a,Robot action as input,no,no input beyond the preceding frame,schmidgall2024gsvit,arXiv:2403.05949v3,p. 6
 S2,2,GenSurgery / GSViT (2024; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -301,7 +301,7 @@ S2,2,GenSurgery / GSViT (2024; P),R5,5a,Success or task signal from the system,n
 S2,2,GenSurgery / GSViT (2024; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,2,GenSurgery / GSViT (2024; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,2,GenSurgery / GSViT (2024; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,3,VISAGE (2024; J),R1,1a,Robot action as input,no,action-graph triplets,yeganeh2024visage,arXiv:2410.17751v2,p. 1
 S2,3,VISAGE (2024; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -320,7 +320,7 @@ S2,3,VISAGE (2024; J),R5,5a,Success or task signal from the system,not reported,
 S2,3,VISAGE (2024; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,3,VISAGE (2024; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,3,VISAGE (2024; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,3,VISAGE (2024; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,3,VISAGE (2024; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,3,VISAGE (2024; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,4,SurgSora (2025; J),R1,1a,Robot action as input,no,user trajectory converted to optical flow,chen2025surgsora,arXiv:2412.14018v3,p. 1
 S2,4,SurgSora (2025; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -339,7 +339,7 @@ S2,4,SurgSora (2025; J),R5,5a,Success or task signal from the system,not reporte
 S2,4,SurgSora (2025; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,4,SurgSora (2025; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,4,SurgSora (2025; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,4,SurgSora (2025; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,4,SurgSora (2025; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,4,SurgSora (2025; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,5,HieraSurg (2025; J),R1,1a,Robot action as input,no,"phase, action triplets, panoptic segmentation",biagini2025hierasurg,arXiv:2506.21287v1,p. 1
 S2,5,HieraSurg (2025; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -358,7 +358,7 @@ S2,5,HieraSurg (2025; J),R5,5a,Success or task signal from the system,not report
 S2,5,HieraSurg (2025; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,5,HieraSurg (2025; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,5,HieraSurg (2025; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,5,HieraSurg (2025; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,5,HieraSurg (2025; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,5,HieraSurg (2025; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,6,SG2VID (2025; J),R1,1a,Robot action as input,no,scene graph,sivakumar2025sg2vid,arXiv:2506.03082v2,p. 1
 S2,6,SG2VID (2025; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -377,7 +377,7 @@ S2,6,SG2VID (2025; J),R5,5a,Success or task signal from the system,not reported,
 S2,6,SG2VID (2025; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,6,SG2VID (2025; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,6,SG2VID (2025; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,6,SG2VID (2025; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,6,SG2VID (2025; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,6,SG2VID (2025; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,7,SurgWM (2025; J),R1,1a,Robot action as input,no,latent actions inferred from unlabelled video,koju2025surgwm,arXiv:2503.02904v2,p. 1
 S2,7,SurgWM (2025; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -396,7 +396,7 @@ S2,7,SurgWM (2025; J),R5,5a,Success or task signal from the system,not reported,
 S2,7,SurgWM (2025; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,7,SurgWM (2025; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,7,SurgWM (2025; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,7,SurgWM (2025; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,7,SurgWM (2025; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,7,SurgWM (2025; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,8,SurgTransfer (2026; P),R1,1a,Robot action as input,no,32-dimensional latent action,koju2026surgtransfer,arXiv:2611.05443v1,p. 1
 S2,8,SurgTransfer (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -415,7 +415,7 @@ S2,8,SurgTransfer (2026; P),R5,5a,Success or task signal from the system,not rep
 S2,8,SurgTransfer (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,8,SurgTransfer (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,8,SurgTransfer (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,8,SurgTransfer (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,8,SurgTransfer (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,8,SurgTransfer (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,9,Suturing WM (2025; P),R1,1a,Robot action as input,no,text prompt with phase label,turkcan2025suturingwm,arXiv:2503.12531v1,p. 2
 S2,9,Suturing WM (2025; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -434,7 +434,7 @@ S2,9,Suturing WM (2025; P),R5,5a,Success or task signal from the system,not repo
 S2,9,Suturing WM (2025; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,9,Suturing WM (2025; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,9,Suturing WM (2025; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,9,Suturing WM (2025; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,9,Suturing WM (2025; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,9,Suturing WM (2025; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,10,SAW (2026; J),R1,1a,Robot action as input,no,"2-D tool-tip trajectory, affordance mask, text",rapuri2026saw,arXiv:2603.13024v1,p. 1
 S2,10,SAW (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -453,7 +453,7 @@ S2,10,SAW (2026; J),R5,5a,Success or task signal from the system,not reported,,,
 S2,10,SAW (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,10,SAW (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,10,SAW (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,10,SAW (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,10,SAW (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,10,SAW (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,11,SurgVista (2026; J),R1,1a,Robot action as input,no,"instrument keypoint trajectories in the image, text",pan2026surgvista,arXiv:2606.19889v1,p. 1
 S2,11,SurgVista (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -472,7 +472,7 @@ S2,11,SurgVista (2026; J),R5,5a,Success or task signal from the system,not repor
 S2,11,SurgVista (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,11,SurgVista (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,11,SurgVista (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,11,SurgVista (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,11,SurgVista (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,11,SurgVista (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,12,SWoMo (2026; J),R1,1a,Robot action as input,no,"tool tip, orientation and articulation estimated from video drive a rule-based simulator; no robot",sivakumar2026swomo,arXiv:2605.16530v2,p. 4
 S2,12,SWoMo (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -491,7 +491,7 @@ S2,12,SWoMo (2026; J),R5,5a,Success or task signal from the system,not reported,
 S2,12,SWoMo (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,12,SWoMo (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,12,SWoMo (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,12,SWoMo (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,12,SWoMo (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,12,SWoMo (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,13,SurgGenesis (2026; P),R1,1a,Robot action as input,no,"structured text (phase, instrument, verb, target) with coordinate-aware motion cues",zhong2026surggenesis,arXiv:2611.32054v1,p. 3
 S2,13,SurgGenesis (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -510,7 +510,7 @@ S2,13,SurgGenesis (2026; P),R5,5a,Success or task signal from the system,not rep
 S2,13,SurgGenesis (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,13,SurgGenesis (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,13,SurgGenesis (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,13,SurgGenesis (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,13,SurgGenesis (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,13,SurgGenesis (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,14,SAGA (2026; P),R1,1a,Robot action as input,no,"instrument trajectory in the image plane, issued to frozen video generators",zhong2026saga,arXiv:2611.37029v1,pp. 2-3
 S2,14,SAGA (2026; P),R1,1b,Closed-loop use in the system,yes,an agent re-tracks each generated segment and re-aims the next trajectory command; no robot policy,zhong2026saga,arXiv:2611.37029v1,p. 3
@@ -529,7 +529,7 @@ S2,14,SAGA (2026; P),R5,5a,Success or task signal from the system,yes,"endpoint 
 S2,14,SAGA (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,14,SAGA (2026; P),R5,5c,Safety signal from the system,not reported,the image-plane axis-pivot residual is a diagnostic; the authors state that it does not establish physical compliance with the remote centre of motion,zhong2026saga,arXiv:2611.37029v1,p. 8
 S2,14,SAGA (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,14,SAGA (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,14,SAGA (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,14,SAGA (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R1,1a,Robot action as input,yes,44-D relative action; in the Versius hours the surgeon console input,nelson2026openh,arXiv:2604.21017v3,"pp. 2, 19"
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R1,1b,Closed-loop use in the system,no,evaluated by open-loop replay of recorded actions,nelson2026openh,arXiv:2604.21017v3,p. 22
@@ -548,7 +548,7 @@ S2,15,Cosmos-H-Surgical-Simulator (2026; P),R5,5a,Success or task signal from th
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,15,Cosmos-H-Surgical-Simulator (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,15,Cosmos-H-Surgical-Simulator (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,16,SurgCast (2026; P),R1,1a,Robot action as input,yes,prospective robot actions (commanded kinematics),liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
 S2,16,SurgCast (2026; P),R1,1b,Closed-loop use in the system,not reported,closed loop drawn in the concept figure only,liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
@@ -567,7 +567,7 @@ S2,16,SurgCast (2026; P),R5,5a,Success or task signal from the system,not report
 S2,16,SurgCast (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,16,SurgCast (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,16,SurgCast (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,16,SurgCast (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,16,SurgCast (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,16,SurgCast (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,17,Blob representation (2026; J),R1,1a,Robot action as input,yes,robot kinematics projected to 2-D tool blobs (JIGSAWS),mennillo2026blob,publisher or repository PDF,p. 1
 S2,17,Blob representation (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -586,7 +586,7 @@ S2,17,Blob representation (2026; J),R5,5a,Success or task signal from the system
 S2,17,Blob representation (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,17,Blob representation (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,17,Blob representation (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,17,Blob representation (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,17,Blob representation (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,17,Blob representation (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R1,1a,Robot action as input,yes,"28-D action per time step: per arm translation, 6-D rotation, jaw, energy active, thumbstick",nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
 S2,18,Cosmos3-H-Dreams (2026; M),R1,1b,Closed-loop use in the system,yes,interactive teleoperated serving in real time,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description; Inference"
@@ -605,7 +605,7 @@ S2,18,Cosmos3-H-Dreams (2026; M),R5,5a,Success or task signal from the system,no
 S2,18,Cosmos3-H-Dreams (2026; M),R5,5b,Damage signal from the system,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R5,5c,Safety signal from the system,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,18,Cosmos3-H-Dreams (2026; M),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,18,Cosmos3-H-Dreams (2026; M),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R1,1a,Robot action as input,no,EndoWAM generates the endoscope action itself; CrossScope predicts views,lin2026endowam,arXiv:2608.01221v1,p. 1
 S2,19,EndoWAM; CrossScope (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -624,7 +624,7 @@ S2,19,EndoWAM; CrossScope (2026; P),R5,5a,Success or task signal from the system
 S2,19,EndoWAM; CrossScope (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,19,EndoWAM; CrossScope (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,19,EndoWAM; CrossScope (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,"EndoWAM acts as the policy on a robotic endoscope in phantoms (80.2% mean success over 3 procedures, 32 trials each); no policy is trained in a model",lin2026endowam,arXiv:2608.01221v1,"p. 6, Table 1"
 S2,20,Bronchoscopy agents (2026; P),R1,1a,Robot action as input,yes,"bronchoscope commands: translation, four bending directions, target switch",wu2026bronchoscopy,arXiv:2603.07909v1,p. 6
 S2,20,Bronchoscopy agents (2026; P),R1,1b,Closed-loop use in the system,yes,world model predicts the outcome of candidate actions during navigation,wu2026bronchoscopy,arXiv:2603.07909v1,pp. 6-7
@@ -643,7 +643,7 @@ S2,20,Bronchoscopy agents (2026; P),R5,5a,Success or task signal from the system
 S2,20,Bronchoscopy agents (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,20,Bronchoscopy agents (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,20,Bronchoscopy agents (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"plans computed with the model executed in an airway phantom, three ex vivo porcine lungs and a live pig",wu2026bronchoscopy,arXiv:2603.07909v1,p. 1
 S2,21,ColonoWorld (2026; P),R1,1a,Robot action as input,no,"camera trajectory recovered from the video by a pose estimator, with a coarse 3-D tube of the colon",hong2026colonoworld,arXiv:2611.30372v1,"pp. 2, 6"
 S2,21,ColonoWorld (2026; P),R1,1b,Closed-loop use in the system,no,no policy has been trained or run inside the model,hong2026colonoworld,arXiv:2611.30372v1,p. 8
@@ -662,7 +662,7 @@ S2,21,ColonoWorld (2026; P),R5,5a,Success or task signal from the system,not rep
 S2,21,ColonoWorld (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,21,ColonoWorld (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,21,ColonoWorld (2026; P),R6,6a,Physical response checked against measurement,no,the motion of the colon in the in vivo videos cannot be measured,hong2026colonoworld,arXiv:2611.30372v1,p. 8
-S2,21,ColonoWorld (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,21,ColonoWorld (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,21,ColonoWorld (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",no,no policy trained in the model,hong2026colonoworld,arXiv:2611.30372v1,p. 8
 S2,22,SlipWM (2026; P),R1,1a,Robot action as input,yes,"operator commands (bending, insertion) and motor encoder readings of a robotic colonoscope",le2026slipwm,arXiv:2612.08226v1,"pp. 3, 5"
 S2,22,SlipWM (2026; P),R1,1b,Closed-loop use in the system,no,one-second-ahead prediction on logged teleoperation; no planning or closed-loop control tested,le2026slipwm,arXiv:2612.08226v1,p. 8
@@ -681,7 +681,7 @@ S2,22,SlipWM (2026; P),R5,5a,Success or task signal from the system,not reported
 S2,22,SlipWM (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,22,SlipWM (2026; P),R5,5c,Safety signal from the system,yes,"stall probability one second ahead from 32 sampled futures (AUC 0.93 on held-out episodes), scored offline",le2026slipwm,arXiv:2612.08226v1,"pp. 1, 5"
 S2,22,SlipWM (2026; P),R6,6a,Physical response checked against measurement,yes,"predicted tip displacement scored against an electromagnetic tracker at the tip (stall AUC 0.933, onset AUC 0.882); two colon phantoms, no tissue response measured",le2026slipwm,arXiv:2612.08226v1,"pp. 2, 8"
-S2,22,SlipWM (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,22,SlipWM (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,22,SlipWM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",no,no planning or closed-loop control tested,le2026slipwm,arXiv:2612.08226v1,p. 8
 S2,23,Cosmos-Surg-dVRK (2025; J),R1,1a,Robot action as input,yes,relative Cartesian action,zbinden2025cosmossurg,arXiv:2510.16240v2,p. 5
 S2,23,Cosmos-Surg-dVRK (2025; J),R1,1b,Closed-loop use in the system,yes,policies rolled out online in the model,zbinden2025cosmossurg,arXiv:2510.16240v2,"p. 1, Fig. 1"
@@ -700,7 +700,7 @@ S2,23,Cosmos-Surg-dVRK (2025; J),R5,5a,Success or task signal from the system,ye
 S2,23,Cosmos-Surg-dVRK (2025; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,23,Cosmos-Surg-dVRK (2025; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,23,Cosmos-Surg-dVRK (2025; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,23,Cosmos-Surg-dVRK (2025; J),R6,6b,Policy-ranking agreement with a real robot,yes,"Pearson 0.718 (human labels) and 0.756 (classifier) against the real dVRK Si, pooled over 4 suture-pad tasks, 6 checkpoints",zbinden2025cosmossurg,arXiv:2510.16240v2,"pp. 1, 8"
+S2,23,Cosmos-Surg-dVRK (2025; J),R6,6b,Policy-ranking fidelity with a real robot,yes,"Pearson 0.718 (human labels) and 0.756 (classifier) against the real dVRK Si, pooled over 4 suture-pad tasks, 6 checkpoints",zbinden2025cosmossurg,arXiv:2510.16240v2,"pp. 1, 8"
 S2,23,Cosmos-Surg-dVRK (2025; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,24,SurgVeo (2025; P),R1,1a,Robot action as input,no,text prompt (zero-shot Veo 3),chen2025surgveo,arXiv:2511.01775v1,p. 1
 S2,24,SurgVeo (2025; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -719,7 +719,7 @@ S2,24,SurgVeo (2025; P),R5,5a,Success or task signal from the system,not reporte
 S2,24,SurgVeo (2025; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,24,SurgVeo (2025; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,24,SurgVeo (2025; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,24,SurgVeo (2025; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,24,SurgVeo (2025; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,24,SurgVeo (2025; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R1,1a,Robot action as input,yes,"stream of robot kinematics from a console, VR headset, keyboard or policy",gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 1
 S2,25,Cosmos-H-Dreams (2026; P),R1,1b,Closed-loop use in the system,yes,interactive real-time control and policy rollouts,gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 1
@@ -738,7 +738,7 @@ S2,25,Cosmos-H-Dreams (2026; P),R5,5a,Success or task signal from the system,yes
 S2,25,Cosmos-H-Dreams (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,25,Cosmos-H-Dreams (2026; P),R6,6b,Policy-ranking agreement with a real robot,yes,"Pearson 0.696, MMRV 0.23 over 6 checkpoints, 4 tasks; per task negative on handover and knot tying",gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,"pp. 11, 14"
+S2,25,Cosmos-H-Dreams (2026; P),R6,6b,Policy-ranking fidelity with a real robot,yes,"Pearson 0.696, MMRV 0.23 over 6 checkpoints, 4 tasks; per task negative on handover and knot tying",gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,"pp. 11, 14"
 S2,25,Cosmos-H-Dreams (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,training policies on generated episodes left to future work,gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 14
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R1,1a,Robot action as input,no,text; pseudo-kinematics are inferred afterwards by an inverse-dynamics model,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 5
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -757,7 +757,7 @@ S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R5,5a,Success or task signal from 
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,"policies trained with generated videos are evaluated offline against real trajectories, not executed",he2025cosmoshsurgical,arXiv:2512.23162v4,p. 8
 S2,27,SurgReact (2026; P),R1,1a,Robot action as input,yes,"dual-arm kinematics: relative translation, 6-D relative rotation and jaw opening per arm (20-D)",shi2026surgreact,arXiv:2611.39936v1,p. 14
 S2,27,SurgReact (2026; P),R1,1b,Closed-loop use in the system,no,generated windows are used offline as training data,shi2026surgreact,arXiv:2611.39936v1,p. 11
@@ -776,7 +776,7 @@ S2,27,SurgReact (2026; P),R5,5a,Success or task signal from the system,not repor
 S2,27,SurgReact (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,27,SurgReact (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,27,SurgReact (2026; P),R6,6a,Physical response checked against measurement,no,"geometry is scored against Depth Anything 3 estimates from the same video, not against a measurement",shi2026surgreact,arXiv:2611.39936v1,"pp. 7, 18"
-S2,27,SurgReact (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,27,SurgReact (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,27,SurgReact (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,"a policy trained with generated windows is scored offline by action error on held-out real video, not executed",shi2026surgreact,arXiv:2611.39936v1,p. 11
 S2,28,Surgical WAM (2026; P),R1,1a,Robot action as input,no,the model generates the action jointly with future video,bao2026surgicalwam,arXiv:2608.11204v1,p. 1
 S2,28,Surgical WAM (2026; P),R1,1b,Closed-loop use in the system,not reported,the model acts as a policy in the SurRoL simulator (host); evidence of the host is not credited to the model,bao2026surgicalwam,arXiv:2608.11204v1,p. 1
@@ -795,7 +795,7 @@ S2,28,Surgical WAM (2026; P),R5,5a,Success or task signal from the system,not re
 S2,28,Surgical WAM (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,28,Surgical WAM (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,28,Surgical WAM (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,28,Surgical WAM (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,28,Surgical WAM (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,28,Surgical WAM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,29,KineState-SWAM (2026; P),R1,1a,Robot action as input,yes,joint trajectories condition the video; video scored under ground-truth actions as well as under actions predicted by the model,zhou2026kinestate,arXiv:2611.28871v1,"p. 6, Table 1"
 S2,29,KineState-SWAM (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
@@ -814,7 +814,7 @@ S2,29,KineState-SWAM (2026; P),R5,5a,Success or task signal from the system,not 
 S2,29,KineState-SWAM (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,29,KineState-SWAM (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,29,KineState-SWAM (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,30,FoMo-FD (2026; J),R1,1a,Robot action as input,yes,robot action,huang2026fomofd,arXiv:2607.27511v2,p. 1
 S2,30,FoMo-FD (2026; J),R1,1b,Closed-loop use in the system,no,predictions scored offline on recorded rollouts,huang2026fomofd,arXiv:2607.27511v2,p. 4
@@ -833,7 +833,7 @@ S2,30,FoMo-FD (2026; J),R5,5a,Success or task signal from the system,not reporte
 S2,30,FoMo-FD (2026; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,30,FoMo-FD (2026; J),R5,5c,Safety signal from the system,yes,"failure alarm from latent prediction error with conformal thresholds; 95.6% detection at 2.5% false alarms (wrist view), 20 failure modes, 2 simulated and 2 dVRK tasks",huang2026fomofd,arXiv:2607.27511v2,p. 1
 S2,30,FoMo-FD (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,30,FoMo-FD (2026; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,30,FoMo-FD (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,30,FoMo-FD (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,31,GAS (2024; J),R1,1a,Robot action as input,yes,"discrete Cartesian steps, rotation, gripper",lin2024gas,arXiv:2405.17940v1,p. 3
 S2,31,GAS (2024; J),R1,1b,Closed-loop use in the system,yes,policy trained on rollouts of the learned model (DreamerV2),lin2024gas,arXiv:2405.17940v1,p. 3
@@ -852,7 +852,7 @@ S2,31,GAS (2024; J),R5,5a,Success or task signal from the system,yes,learned rew
 S2,31,GAS (2024; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,31,GAS (2024; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,31,GAS (2024; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,31,GAS (2024; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,31,GAS (2024; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,31,GAS (2024; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,dVRK without fine-tuning: 75% and 70% on two phantoms (n=40 each); 69% with unseen objects and grippers (n=120); human-judged,lin2024gas,arXiv:2405.17940v1,"pp. 1, 9-10"
 S2,32,GASv2 (2025; P),R1,1a,Robot action as input,yes,nine discrete actions,lin2025gasv2,arXiv:2508.11200v1,p. 4
 S2,32,GASv2 (2025; P),R1,1b,Closed-loop use in the system,yes,policy trained on rollouts of the learned model,lin2025gasv2,arXiv:2508.11200v1,p. 4
@@ -871,7 +871,7 @@ S2,32,GASv2 (2025; P),R5,5a,Success or task signal from the system,yes,reward in
 S2,32,GASv2 (2025; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,32,GASv2 (2025; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,32,GASv2 (2025; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,32,GASv2 (2025; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,32,GASv2 (2025; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,32,GASv2 (2025; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"dVRK: 65% on a multi-level phantom (n=40); ex vivo porcine stomach: needle 65%, tissue 55% (n=20 each)",lin2025gasv2,arXiv:2508.11200v1,"pp. 1, 15-21"
 S2,33,S2-HWM (2026; P),R1,1a,Robot action as input,yes,"discrete Cartesian steps, yaw, gripper",zhang2026s2hwm,arXiv:2608.13103v1,p. 5
 S2,33,S2-HWM (2026; P),R1,1b,Closed-loop use in the system,yes,policy trained in the learned model,zhang2026s2hwm,arXiv:2608.13103v1,p. 1
@@ -890,7 +890,7 @@ S2,33,S2-HWM (2026; P),R5,5a,Success or task signal from the system,yes,reward i
 S2,33,S2-HWM (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,33,S2-HWM (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,33,S2-HWM (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,33,S2-HWM (2026; P),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,33,S2-HWM (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,33,S2-HWM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,evaluated in the simulator only (98.7% success),zhang2026s2hwm,arXiv:2608.13103v1,p. 1
 S2,34,VisuoSpatial Foresight (2020; J),R1,1a,Robot action as input,yes,pick point and pull vector,hoque2020vsf,arXiv:2003.09044v3,p. 2
 S2,34,VisuoSpatial Foresight (2020; J),R1,1b,Closed-loop use in the system,yes,model-predictive planning with the learned model,hoque2020vsf,arXiv:2003.09044v3,p. 2
@@ -909,7 +909,7 @@ S2,34,VisuoSpatial Foresight (2020; J),R5,5a,Success or task signal from the sys
 S2,34,VisuoSpatial Foresight (2020; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,34,VisuoSpatial Foresight (2020; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,34,VisuoSpatial Foresight (2020; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,plans executed on the dVRK (fabric smoothing and folding),hoque2020vsf,arXiv:2003.09044v3,"pp. 1, 7-9"
 S2,35,Shin et al.(2019; J),R1,1a,Robot action as input,yes,robot control inputs,shin2019mpc,arXiv:1902.01459v2,p. 4
 S2,35,Shin et al.(2019; J),R1,1b,Closed-loop use in the system,yes,model-predictive control with the learned model,shin2019mpc,arXiv:1902.01459v2,p. 1
@@ -928,5 +928,5 @@ S2,35,Shin et al.(2019; J),R5,5a,Success or task signal from the system,not repo
 S2,35,Shin et al.(2019; J),R5,5b,Damage signal from the system,not reported,,,,
 S2,35,Shin et al.(2019; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,35,Shin et al.(2019; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,35,Shin et al.(2019; J),R6,6b,Policy-ranking agreement with a real robot,not reported,,,,
+S2,35,Shin et al.(2019; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,35,Shin et al.(2019; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"Raven IV on a latex sheet, three trials",shin2019mpc,arXiv:1902.01459v2,"p. 6, Fig. 9"

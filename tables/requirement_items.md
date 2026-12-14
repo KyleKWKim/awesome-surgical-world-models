@@ -29,7 +29,7 @@
 | 4c Failure states produced | R4 | the system produces states after a failed or erroneous action |
 | 5a Success, 5b Damage, 5c Safety signal from the system | R5 | the system computes the signal |
 | 6a Physical response checked against measurement | R6 | predicted force, deformation, or geometry is compared with measurement |
-| 6b Policy-ranking agreement with a real robot | R6 | agreement between in-model and real-robot outcomes of several policies is reported |
+| 6b Policy-ranking fidelity with a real robot | R6 | agreement between in-model and real-robot outcomes of several policies is reported |
 | 6c Real-robot execution | R6 | a policy trained in the system, or a plan computed in it, was executed on a real robot |
 
 ## Values
