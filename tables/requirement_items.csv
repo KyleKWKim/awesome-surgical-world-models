@@ -6,7 +6,7 @@ S1,1,dVRL (2019),R2,2a,Deformation,no,rigid bodies only,,,
 S1,1,dVRL (2019),R2,2b,Separation by cutting,no,rigid bodies only,,,
 S1,1,dVRL (2019),R2,2c,Bleeding,no,rigid bodies only,,,
 S1,1,dVRL (2019),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,rigid bodies only,,,
-S1,1,dVRL (2019),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,1,dVRL (2019),R2,2e,Tissue response scored,not reported,,,,
 S1,1,dVRL (2019),R3,3a,Endoscopic images as output,yes,basic,richter2019dvrl,arXiv:1903.02090v2,p. 2
 S1,1,dVRL (2019),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,1,dVRL (2019),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -25,7 +25,7 @@ S1,2,AMBF (2019) + suturing env.(2022),R2,2a,Deformation,no,rigid bodies; thread
 S1,2,AMBF (2019) + suturing env.(2022),R2,2b,Separation by cutting,no,rigid bodies only,,,
 S1,2,AMBF (2019) + suturing env.(2022),R2,2c,Bleeding,no,rigid bodies only,,,
 S1,2,AMBF (2019) + suturing env.(2022),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,rigid bodies only,,,
-S1,2,AMBF (2019) + suturing env.(2022),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,2,AMBF (2019) + suturing env.(2022),R2,2e,Tissue response scored,not reported,,,,
 S1,2,AMBF (2019) + suturing env.(2022),R3,3a,Endoscopic images as output,yes,basic,munawar2022suturing,publisher or repository PDF,p. 1
 S1,2,AMBF (2019) + suturing env.(2022),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,2,AMBF (2019) + suturing env.(2022),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -44,7 +44,7 @@ S1,3,UnityFlexML (2020),R2,2a,Deformation,yes,PBD soft tissue (fat over a kidney
 S1,3,UnityFlexML (2020),R2,2b,Separation by cutting,no,,tagliabue2020unityflexml,publisher or repository PDF,
 S1,3,UnityFlexML (2020),R2,2c,Bleeding,no,,tagliabue2020unityflexml,publisher or repository PDF,
 S1,3,UnityFlexML (2020),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,tagliabue2020unityflexml,publisher or repository PDF,
-S1,3,UnityFlexML (2020),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,3,UnityFlexML (2020),R2,2e,Tissue response scored,not reported,,,,
 S1,3,UnityFlexML (2020),R3,3a,Endoscopic images as output,yes,Unity,tagliabue2020unityflexml,publisher or repository PDF,p. 2
 S1,3,UnityFlexML (2020),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,3,UnityFlexML (2020),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -63,7 +63,7 @@ S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2a,Deformation
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2b,Separation by cutting,no,,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2c,Bleeding,no,,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,,,
-S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R2,2e,Tissue response scored,not reported,,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R3,3a,Endoscopic images as output,yes,basic,xu2021surrol,arXiv:2108.13035v1,p. 3
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,4,SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -82,7 +82,7 @@ S1,5,SurgVLA-Bench (2026),R2,2a,Deformation,no,rigid bodies only,,,
 S1,5,SurgVLA-Bench (2026),R2,2b,Separation by cutting,no,rigid bodies only,,,
 S1,5,SurgVLA-Bench (2026),R2,2c,Bleeding,no,rigid bodies only,,,
 S1,5,SurgVLA-Bench (2026),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,rigid bodies only,,,
-S1,5,SurgVLA-Bench (2026),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,5,SurgVLA-Bench (2026),R2,2e,Tissue response scored,not reported,,,,
 S1,5,SurgVLA-Bench (2026),R3,3a,Endoscopic images as output,yes,224x224 RGB and depth,sun2026surgvlabench,arXiv:2606.29247v1,p. 4
 S1,5,SurgVLA-Bench (2026),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,5,SurgVLA-Bench (2026),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -101,7 +101,7 @@ S1,6,LapGym (2023),R2,2a,Deformation,yes,FEM tissue,scheikl2023lapgym,arXiv:2302
 S1,6,LapGym (2023),R2,2b,Separation by cutting,yes,dissection by carving (topology change),scheikl2023lapgym,arXiv:2302.09606v1,p. 5
 S1,6,LapGym (2023),R2,2c,Bleeding,no,,,,
 S1,6,LapGym (2023),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,electrocautery hook represented by carving; no thermal model,scheikl2023lapgym,arXiv:2302.09606v1,p. 5
-S1,6,LapGym (2023),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,6,LapGym (2023),R2,2e,Tissue response scored,not reported,,,,
 S1,6,LapGym (2023),R3,3a,Endoscopic images as output,yes,basic,scheikl2023lapgym,arXiv:2302.09606v1,p. 7
 S1,6,LapGym (2023),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,6,LapGym (2023),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -120,7 +120,7 @@ S1,7,Surgical Gym (2024),R2,2a,Deformation,no,rigid bodies only,,,
 S1,7,Surgical Gym (2024),R2,2b,Separation by cutting,no,rigid bodies only,,,
 S1,7,Surgical Gym (2024),R2,2c,Bleeding,no,rigid bodies only,,,
 S1,7,Surgical Gym (2024),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,rigid bodies only,,,
-S1,7,Surgical Gym (2024),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,7,Surgical Gym (2024),R2,2e,Tissue response scored,not reported,,,,
 S1,7,Surgical Gym (2024),R3,3a,Endoscopic images as output,yes,basic,schmidgall2023surgicalgym,arXiv:2310.04676v2,p. 6
 S1,7,Surgical Gym (2024),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,7,Surgical Gym (2024),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -139,7 +139,7 @@ S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2a,Deformation,yes,deformable 
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2b,Separation by cutting,no,rigid bodies only,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2c,Bleeding,no,rigid bodies only,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,rigid bodies only,,,
-S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2e,Tissue response scored or rated,not reported,,,,
+S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R2,2e,Tissue response scored,not reported,,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R3,3a,Endoscopic images as output,yes,photorealistic (RTX),yu2024orbitsurgical,arXiv:2404.16027v1,p. 1
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,8,ORBIT-Surgical (2024); SurgicAI; SuFIA-BC,R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -158,7 +158,7 @@ S1,9,FF-SRL (2024),R2,2a,Deformation,yes,XPBD tissue,dallalba2024ffsrl,arXiv:250
 S1,9,FF-SRL (2024),R2,2b,Separation by cutting,no,,,,
 S1,9,FF-SRL (2024),R2,2c,Bleeding,no,,,,
 S1,9,FF-SRL (2024),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,,,
-S1,9,FF-SRL (2024),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,9,FF-SRL (2024),R2,2e,Tissue response scored,not reported,,,,
 S1,9,FF-SRL (2024),R3,3a,Endoscopic images as output,yes,basic,dallalba2024ffsrl,arXiv:2503.18616v2,p. 2
 S1,9,FF-SRL (2024),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,9,FF-SRL (2024),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -177,7 +177,7 @@ S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2a,Deformation,yes,PBD and MPM tissue,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2b,Separation by cutting,yes,CRESSim and CRESSim-MPM,ou2025cressimmpm,arXiv:2502.18437v3,p. 1
 S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2c,Bleeding,yes,"blood as a fluid (CRESSim, CRESSim-Neo)",ou2024cressim,arXiv:2404.05888v2,p. 1
 S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2d,"Energy effect (smoke, thermal change, coagulation)",yes,thermal coagulation (CRESSim-Neo only); no version models all four,ou2026cressimneo,arXiv:2608.25192v2,p. 1
-S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,10,CRESSim / -MPM / -Neo (2024--26),R2,2e,Tissue response scored,not reported,,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R3,3a,Endoscopic images as output,yes,basic to mid,ou2024cressim,arXiv:2404.05888v2,p. 1
 S1,10,CRESSim / -MPM / -Neo (2024--26),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,10,CRESSim / -MPM / -Neo (2024--26),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -196,7 +196,7 @@ S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2a,Deformation
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2b,Separation by cutting,yes,cutting by topology updates,nvidia2026medphys,NVIDIA developer blog,blog
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2c,Bleeding,not reported,fluids not mentioned,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2d,"Energy effect (smoke, thermal change, coagulation)",yes,diathermy with thermal diffusion,nvidia2026medphys,NVIDIA developer blog,blog
-S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R2,2e,Tissue response scored,not reported,,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R3,3a,Endoscopic images as output,yes,photorealistic,nvidia2025isaachealthcare,GitHub README (i4h-workflows),README
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,11,Isaac for Healthcare (2025) + Medical Physics Sim.(2026),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -215,7 +215,7 @@ S1,12,RGB-D tetrahedralization (2026),R2,2a,Deformation,yes,"implicit FEM, tetra
 S1,12,RGB-D tetrahedralization (2026),R2,2b,Separation by cutting,no,,,,
 S1,12,RGB-D tetrahedralization (2026),R2,2c,Bleeding,no,,,,
 S1,12,RGB-D tetrahedralization (2026),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,,,
-S1,12,RGB-D tetrahedralization (2026),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,12,RGB-D tetrahedralization (2026),R2,2e,Tissue response scored,not reported,,,,
 S1,12,RGB-D tetrahedralization (2026),R3,3a,Endoscopic images as output,yes,mid,oh2026tet,arXiv:2609.25642v2,p. 1
 S1,12,RGB-D tetrahedralization (2026),R3,3b,Compared with real endoscopic video on a reported measure,not reported,"front-surface depth and silhouette are compared with an RGB-D recording (see 6a), not appearance",,,
 S1,12,RGB-D tetrahedralization (2026),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -234,7 +234,7 @@ S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2a,Deformation,yes,FEM soft b
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2b,Separation by cutting,no,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2c,Bleeding,no,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,,,
-S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,13,DeformerNet (2022--23); DefGoalNet (2024),R2,2e,Tissue response scored,not reported,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R3,3a,Endoscopic images as output,no,partial-view point clouds; no image rendering used,thach2023deformernet,arXiv:2305.04449v3,p. 1
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S1,13,DeformerNet (2022--23); DefGoalNet (2024),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -253,7 +253,7 @@ S1,14,PBD suturing + MPM tissue (2026),R2,2a,Deformation,yes,MPM tissue with PBD
 S1,14,PBD suturing + MPM tissue (2026),R2,2b,Separation by cutting,no,,,,
 S1,14,PBD suturing + MPM tissue (2026),R2,2c,Bleeding,no,,,,
 S1,14,PBD suturing + MPM tissue (2026),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,,,
-S1,14,PBD suturing + MPM tissue (2026),R2,2e,Tissue response scored or rated,not reported,,,,
+S1,14,PBD suturing + MPM tissue (2026),R2,2e,Tissue response scored,not reported,,,,
 S1,14,PBD suturing + MPM tissue (2026),R3,3a,Endoscopic images as output,yes,mid,mussin2026,arXiv:2607.27494v1,p. 5
 S1,14,PBD suturing + MPM tissue (2026),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S1,14,PBD suturing + MPM tissue (2026),R4,4a,Start from a chosen state,by construction,simulator state can be set,,,
@@ -272,7 +272,7 @@ S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2a,Deformation
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2b,Separation by cutting,not reported,SurGen generates the clipping-and-cutting phase from a text prompt; separation is not reported as a result,cho2024surgen,arXiv:2408.14028v3,p. 3
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R2,2e,Tissue response scored,not reported,,,,
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R3,3a,Endoscopic images as output,yes,,li2024endora,arXiv:2403.11050v1,p. 6
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, FID, IS against Colonoscopic, Kvasir-Capsule, CholecTriplet (Endora); FID, FVD (SurGen); FVD, CD-FVD, FID, IS (MedSora)",li2024endora,arXiv:2403.11050v1,"p. 6, Table 1"
 S2,1,Endora (2024; J); SurGen (P); Bora (P); MedSora (2026; J),R4,4a,Start from a chosen state,no,"generated from noise or a text prompt, not from a given state",li2024endora,arXiv:2403.11050v1,"p. 3, Fig. 1"
@@ -291,7 +291,7 @@ S2,2,GenSurgery / GSViT (2024; P),R2,2a,Deformation,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R2,2b,Separation by cutting,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R2,2c,Bleeding,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,2,GenSurgery / GSViT (2024; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,2,GenSurgery / GSViT (2024; P),R2,2e,Tissue response scored,not reported,,,,
 S2,2,GenSurgery / GSViT (2024; P),R3,3a,Endoscopic images as output,yes,next-frame reconstruction,schmidgall2024gsvit,arXiv:2403.05949v3,p. 6
 S2,2,GenSurgery / GSViT (2024; P),R3,3b,Compared with real endoscopic video on a reported measure,not reported,predicted frames are not compared with real video; reported results are run time and phase recognition,schmidgall2024gsvit,arXiv:2403.05949v3,"pp. 7-8, Table 1"
 S2,2,GenSurgery / GSViT (2024; P),R4,4a,Start from a chosen state,recorded frames,one input frame,schmidgall2024gsvit,arXiv:2403.05949v3,p. 6
@@ -310,7 +310,7 @@ S2,3,VISAGE (2024; J),R2,2a,Deformation,not reported,,,,
 S2,3,VISAGE (2024; J),R2,2b,Separation by cutting,not reported,cutting requested by a triplet; separation is not reported as a result,yeganeh2024visage,arXiv:2410.17751v2,p. 2
 S2,3,VISAGE (2024; J),R2,2c,Bleeding,not reported,,,,
 S2,3,VISAGE (2024; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,3,VISAGE (2024; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,3,VISAGE (2024; J),R2,2e,Tissue response scored,not reported,,,,
 S2,3,VISAGE (2024; J),R3,3a,Endoscopic images as output,yes,,yeganeh2024visage,arXiv:2410.17751v2,p. 6
 S2,3,VISAGE (2024; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, PSNR, LPIPS, SSIM on CholecT50",yeganeh2024visage,arXiv:2410.17751v2,"p. 6, Table 1"
 S2,3,VISAGE (2024; J),R4,4a,Start from a chosen state,recorded frames,single initial frame,yeganeh2024visage,arXiv:2410.17751v2,p. 1
@@ -329,7 +329,7 @@ S2,4,SurgSora (2025; J),R2,2a,Deformation,not reported,,,,
 S2,4,SurgSora (2025; J),R2,2b,Separation by cutting,not reported,,,,
 S2,4,SurgSora (2025; J),R2,2c,Bleeding,not reported,,,,
 S2,4,SurgSora (2025; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,4,SurgSora (2025; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,4,SurgSora (2025; J),R2,2e,Tissue response scored,not reported,,,,
 S2,4,SurgSora (2025; J),R3,3a,Endoscopic images as output,yes,,chen2025surgsora,arXiv:2412.14018v3,p. 5
 S2,4,SurgSora (2025; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, CD-FVD and image metrics on CoPESD",chen2025surgsora,arXiv:2412.14018v3,p. 5
 S2,4,SurgSora (2025; J),R4,4a,Start from a chosen state,recorded frames,single input frame,chen2025surgsora,arXiv:2412.14018v3,p. 1
@@ -348,7 +348,7 @@ S2,5,HieraSurg (2025; J),R2,2a,Deformation,not reported,,,,
 S2,5,HieraSurg (2025; J),R2,2b,Separation by cutting,not reported,,,,
 S2,5,HieraSurg (2025; J),R2,2c,Bleeding,not reported,,,,
 S2,5,HieraSurg (2025; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,5,HieraSurg (2025; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,5,HieraSurg (2025; J),R2,2e,Tissue response scored,not reported,,,,
 S2,5,HieraSurg (2025; J),R3,3a,Endoscopic images as output,yes,,biagini2025hierasurg,arXiv:2506.21287v1,p. 6
 S2,5,HieraSurg (2025; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, FID, FID with PeskaVLP features",biagini2025hierasurg,arXiv:2506.21287v1,p. 6
 S2,5,HieraSurg (2025; J),R4,4a,Start from a chosen state,recorded frames,initial frame,biagini2025hierasurg,arXiv:2506.21287v1,p. 1
@@ -367,7 +367,7 @@ S2,6,SG2VID (2025; J),R2,2a,Deformation,not reported,,,,
 S2,6,SG2VID (2025; J),R2,2b,Separation by cutting,not reported,,,,
 S2,6,SG2VID (2025; J),R2,2c,Bleeding,not reported,,,,
 S2,6,SG2VID (2025; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,6,SG2VID (2025; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,6,SG2VID (2025; J),R2,2e,Tissue response scored,not reported,,,,
 S2,6,SG2VID (2025; J),R3,3a,Endoscopic images as output,yes,,sivakumar2025sg2vid,arXiv:2506.03082v2,p. 6
 S2,6,SG2VID (2025; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, FID, LPIPS on Cataract-1k, CATARACTS, Cholec80",sivakumar2025sg2vid,arXiv:2506.03082v2,"p. 6, Table 1"
 S2,6,SG2VID (2025; J),R4,4a,Start from a chosen state,recorded frames,optional first frame,sivakumar2025sg2vid,arXiv:2506.03082v2,"p. 2, Fig. 1"
@@ -386,7 +386,7 @@ S2,7,SurgWM (2025; J),R2,2a,Deformation,yes,stated by the authors from generated
 S2,7,SurgWM (2025; J),R2,2b,Separation by cutting,not reported,,,,
 S2,7,SurgWM (2025; J),R2,2c,Bleeding,not reported,,,,
 S2,7,SurgWM (2025; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,7,SurgWM (2025; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,7,SurgWM (2025; J),R2,2e,Tissue response scored,not reported,,,,
 S2,7,SurgWM (2025; J),R3,3a,Endoscopic images as output,yes,,koju2025surgwm,arXiv:2503.02904v2,p. 8
 S2,7,SurgWM (2025; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD on SurgToolLoc-2022,koju2025surgwm,arXiv:2503.02904v2,p. 8
 S2,7,SurgWM (2025; J),R4,4a,Start from a chosen state,recorded frames,input frames,koju2025surgwm,arXiv:2503.02904v2,p. 3
@@ -405,7 +405,7 @@ S2,8,SurgTransfer (2026; P),R2,2a,Deformation,yes,rated by surgeons (environment
 S2,8,SurgTransfer (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,8,SurgTransfer (2026; P),R2,2c,Bleeding,not reported,the rating item on bleeding applies only where bleeding is present,koju2026surgtransfer,arXiv:2611.05443v1,p. 11
 S2,8,SurgTransfer (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,the rating item on energy effects applies only where present,koju2026surgtransfer,arXiv:2611.05443v1,p. 11
-S2,8,SurgTransfer (2026; P),R2,2e,Tissue response scored or rated,yes,"5 surgeons, 40 videos: environment response 3.31 of 5",koju2026surgtransfer,arXiv:2611.05443v1,"pp. 5, 9"
+S2,8,SurgTransfer (2026; P),R2,2e,Tissue response scored,yes,"5 surgeons, 40 videos: environment response 3.31 of 5",koju2026surgtransfer,arXiv:2611.05443v1,"pp. 5, 9"
 S2,8,SurgTransfer (2026; P),R3,3a,Endoscopic images as output,yes,,koju2026surgtransfer,arXiv:2611.05443v1,p. 5
 S2,8,SurgTransfer (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,CD-FVD between source and transferred videos,koju2026surgtransfer,arXiv:2611.05443v1,p. 5
 S2,8,SurgTransfer (2026; P),R4,4a,Start from a chosen state,recorded frames,first frame,koju2026surgtransfer,arXiv:2611.05443v1,p. 2
@@ -424,7 +424,7 @@ S2,9,Suturing WM (2025; P),R2,2a,Deformation,not reported,,,,
 S2,9,Suturing WM (2025; P),R2,2b,Separation by cutting,not reported,,,,
 S2,9,Suturing WM (2025; P),R2,2c,Bleeding,not reported,,,,
 S2,9,Suturing WM (2025; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,9,Suturing WM (2025; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,9,Suturing WM (2025; P),R2,2e,Tissue response scored,not reported,,,,
 S2,9,Suturing WM (2025; P),R3,3a,Endoscopic images as output,yes,,turkcan2025suturingwm,arXiv:2503.12531v1,p. 2
 S2,9,Suturing WM (2025; P),R3,3b,Compared with real endoscopic video on a reported measure,not reported,no comparison with real video on a reported measure,turkcan2025suturingwm,arXiv:2503.12531v1,
 S2,9,Suturing WM (2025; P),R4,4a,Start from a chosen state,not reported,,,,
@@ -443,7 +443,7 @@ S2,10,SAW (2026; J),R2,2a,Deformation,yes,stated by the authors,rapuri2026saw,ar
 S2,10,SAW (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,10,SAW (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,10,SAW (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,10,SAW (2026; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,10,SAW (2026; J),R2,2e,Tissue response scored,not reported,,,,
 S2,10,SAW (2026; J),R3,3a,Endoscopic images as output,yes,,rapuri2026saw,arXiv:2603.13024v1,p. 5
 S2,10,SAW (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,CD-FVD and image metrics on held-out test data,rapuri2026saw,arXiv:2603.13024v1,"pp. 1, 5"
 S2,10,SAW (2026; J),R4,4a,Start from a chosen state,recorded frames,reference first frame,rapuri2026saw,arXiv:2603.13024v1,p. 2
@@ -462,7 +462,7 @@ S2,11,SurgVista (2026; J),R2,2a,Deformation,yes,measured by point tracking,pan20
 S2,11,SurgVista (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,11,SurgVista (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,11,SurgVista (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,11,SurgVista (2026; J),R2,2e,Tissue response scored or rated,yes,"tissue-response fidelity by point tracking (Average Jaccard, position accuracy)",pan2026surgvista,arXiv:2606.19889v1,p. 7
+S2,11,SurgVista (2026; J),R2,2e,Tissue response scored,yes,"tissue-response fidelity by point tracking (Average Jaccard, position accuracy)",pan2026surgvista,arXiv:2606.19889v1,p. 7
 S2,11,SurgVista (2026; J),R3,3a,Endoscopic images as output,yes,,pan2026surgvista,arXiv:2606.19889v1,p. 7
 S2,11,SurgVista (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"PSNR, SSIM, LPIPS",pan2026surgvista,arXiv:2606.19889v1,p. 7
 S2,11,SurgVista (2026; J),R4,4a,Start from a chosen state,recorded frames,initial frame,pan2026surgvista,arXiv:2606.19889v1,p. 2
@@ -481,7 +481,7 @@ S2,12,SWoMo (2026; J),R2,2a,Deformation,yes,stated by the authors (learned from 
 S2,12,SWoMo (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,12,SWoMo (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,12,SWoMo (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,12,SWoMo (2026; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,12,SWoMo (2026; J),R2,2e,Tissue response scored,not reported,,,,
 S2,12,SWoMo (2026; J),R3,3a,Endoscopic images as output,yes,,sivakumar2026swomo,arXiv:2605.16530v2,p. 6
 S2,12,SWoMo (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, FID, LPIPS on CATARACTS and Cataract-1k",sivakumar2026swomo,arXiv:2605.16530v2,p. 6
 S2,12,SWoMo (2026; J),R4,4a,Start from a chosen state,yes,simulator parameters set directly,sivakumar2026swomo,arXiv:2605.16530v2,p. 4
@@ -500,7 +500,7 @@ S2,13,SurgGenesis (2026; P),R2,2a,Deformation,not reported,,,,
 S2,13,SurgGenesis (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,13,SurgGenesis (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,13,SurgGenesis (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,13,SurgGenesis (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,13,SurgGenesis (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,13,SurgGenesis (2026; P),R3,3a,Endoscopic images as output,yes,,zhong2026surggenesis,arXiv:2611.32054v1,"p. 2, Fig. 1"
 S2,13,SurgGenesis (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,frame RMSE against the aligned real continuation at 1-5 s; R3D-18 FVD-style score 79.94 (89.54 for the unadapted model); LPIPS 0.516,zhong2026surggenesis,arXiv:2611.32054v1,"pp. 7-8, Tables 1-2"
 S2,13,SurgGenesis (2026; P),R4,4a,Start from a chosen state,recorded frames,41 conditioning frames,zhong2026surggenesis,arXiv:2611.32054v1,p. 6
@@ -519,7 +519,7 @@ S2,14,SAGA (2026; P),R2,2a,Deformation,not reported,,,,
 S2,14,SAGA (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,14,SAGA (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,14,SAGA (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,14,SAGA (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,14,SAGA (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,14,SAGA (2026; P),R3,3a,Endoscopic images as output,yes,,zhong2026saga,arXiv:2611.37029v1,p. 1
 S2,14,SAGA (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,not reported,"outputs are scored for command following, tool structure and appearance consistency, not against real video",zhong2026saga,arXiv:2611.37029v1,pp. 5-6
 S2,14,SAGA (2026; P),R4,4a,Start from a chosen state,recorded frames,initial frame of 160 Cholec80 clips,zhong2026saga,arXiv:2611.37029v1,p. 6
@@ -538,7 +538,7 @@ S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2a,Deformation,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,15,Cosmos-H-Surgical-Simulator (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R3,3a,Endoscopic images as output,yes,,nelson2026openh,arXiv:2604.21017v3,p. 18
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"L1, SSIM against held-out episodes; worse on tissue scenes than on benchtop",nelson2026openh,arXiv:2604.21017v3,"pp. 18-19, Fig."
 S2,15,Cosmos-H-Surgical-Simulator (2026; P),R4,4a,Start from a chosen state,recorded frames,held-out episode start,nelson2026openh,arXiv:2604.21017v3,p. 19
@@ -557,7 +557,7 @@ S2,16,SurgCast (2026; P),R2,2a,Deformation,not reported,,,,
 S2,16,SurgCast (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,16,SurgCast (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,16,SurgCast (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,applied zero-shot to a cautery dataset; the energy effect is not reported as a result,liu2026surgcast,arXiv:2610.15645v1,p. 6
-S2,16,SurgCast (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,16,SurgCast (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,16,SurgCast (2026; P),R3,3a,Endoscopic images as output,yes,,liu2026surgcast,arXiv:2610.15645v1,p. 5
 S2,16,SurgCast (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD and image metrics,liu2026surgcast,arXiv:2610.15645v1,p. 5
 S2,16,SurgCast (2026; P),R4,4a,Start from a chosen state,recorded frames,reference frame,liu2026surgcast,arXiv:2610.15645v1,p. 4
@@ -576,7 +576,7 @@ S2,17,Blob representation (2026; J),R2,2a,Deformation,not reported,,,,
 S2,17,Blob representation (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,17,Blob representation (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,17,Blob representation (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,17,Blob representation (2026; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,17,Blob representation (2026; J),R2,2e,Tissue response scored,not reported,,,,
 S2,17,Blob representation (2026; J),R3,3a,Endoscopic images as output,yes,,mennillo2026blob,publisher or repository PDF,p. 6
 S2,17,Blob representation (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"SSIM, PSNR, LPIPS against ground-truth frames",mennillo2026blob,publisher or repository PDF,p. 1
 S2,17,Blob representation (2026; J),R4,4a,Start from a chosen state,recorded frames,autoregressive from recorded frames,mennillo2026blob,publisher or repository PDF,p. 4
@@ -595,7 +595,7 @@ S2,18,Cosmos3-H-Dreams (2026; M),R2,2a,Deformation,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R2,2b,Separation by cutting,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R2,2c,Bleeding,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,energy activation is an input channel; its effect is not reported,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
-S2,18,Cosmos3-H-Dreams (2026; M),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,18,Cosmos3-H-Dreams (2026; M),R2,2e,Tissue response scored,not reported,,,,
 S2,18,Cosmos3-H-Dreams (2026; M),R3,3a,Endoscopic images as output,yes,,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Output"
 S2,18,Cosmos3-H-Dreams (2026; M),R3,3b,Compared with real endoscopic video on a reported measure,no,visual review of 120 held-out cases; no quantitative measure,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Evaluation Dataset"
 S2,18,Cosmos3-H-Dreams (2026; M),R4,4a,Start from a chosen state,recorded frames,one conditioning frame,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description"
@@ -614,7 +614,7 @@ S2,19,EndoWAM; CrossScope (2026; P),R2,2a,Deformation,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,19,EndoWAM; CrossScope (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,19,EndoWAM; CrossScope (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,19,EndoWAM; CrossScope (2026; P),R3,3a,Endoscopic images as output,yes,,liu2026crossscope,arXiv:2608.03211v1,p. 5
 S2,19,EndoWAM; CrossScope (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,visual fidelity metrics on phantom and ERCP episodes (CrossScope),liu2026crossscope,arXiv:2608.03211v1,pp. 5-7
 S2,19,EndoWAM; CrossScope (2026; P),R4,4a,Start from a chosen state,not reported,,,,
@@ -633,7 +633,7 @@ S2,20,Bronchoscopy agents (2026; P),R2,2a,Deformation,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,20,Bronchoscopy agents (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,20,Bronchoscopy agents (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,20,Bronchoscopy agents (2026; P),R3,3a,Endoscopic images as output,yes,,wu2026bronchoscopy,arXiv:2603.07909v1,"p. 7, Fig. 2"
 S2,20,Bronchoscopy agents (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,not reported,"predictions are scored against the goal view, not against the real future view",wu2026bronchoscopy,arXiv:2603.07909v1,
 S2,20,Bronchoscopy agents (2026; P),R4,4a,Start from a chosen state,recorded frames,current real image,wu2026bronchoscopy,arXiv:2603.07909v1,p. 7
@@ -652,7 +652,7 @@ S2,21,ColonoWorld (2026; P),R2,2a,Deformation,no,the tube is assumed to keep its
 S2,21,ColonoWorld (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,21,ColonoWorld (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,21,ColonoWorld (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,21,ColonoWorld (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,21,ColonoWorld (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,21,ColonoWorld (2026; P),R3,3a,Endoscopic images as output,yes,,hong2026colonoworld,arXiv:2611.30372v1,"p. 1, Fig. 1"
 S2,21,ColonoWorld (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD 494 and FID 49.7 against the real test videos (22 clips, 4 held-out patients)",hong2026colonoworld,arXiv:2611.30372v1,"p. 6, Table 2"
 S2,21,ColonoWorld (2026; P),R4,4a,Start from a chosen state,recorded frames,real first frame of a clip,hong2026colonoworld,arXiv:2611.30372v1,p. 6
@@ -671,7 +671,7 @@ S2,22,SlipWM (2026; P),R2,2a,Deformation,not reported,,,,
 S2,22,SlipWM (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,22,SlipWM (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,22,SlipWM (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,22,SlipWM (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,22,SlipWM (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,22,SlipWM (2026; P),R3,3a,Endoscopic images as output,no,"predicts optical-flow statistics and tip trajectories, not images",le2026slipwm,arXiv:2612.08226v1,"p. 5, Fig. 2"
 S2,22,SlipWM (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,22,SlipWM (2026; P),R4,4a,Start from a chosen state,recorded states,"3.2 s of recorded optical flow, encoders and commands",le2026slipwm,arXiv:2612.08226v1,p. 5
@@ -690,7 +690,7 @@ S2,23,Cosmos-Surg-dVRK (2025; J),R2,2a,Deformation,yes,stated by the authors,zbi
 S2,23,Cosmos-Surg-dVRK (2025; J),R2,2b,Separation by cutting,yes,"in-model success on cutting the cystic duct, 2 of 3 (real 2 of 3)",zbinden2025cosmossurg,arXiv:2510.16240v2,p. 12
 S2,23,Cosmos-Surg-dVRK (2025; J),R2,2c,Bleeding,not reported,,,,
 S2,23,Cosmos-Surg-dVRK (2025; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,23,Cosmos-Surg-dVRK (2025; J),R2,2e,Tissue response scored or rated,yes,in-model task success on ex vivo cholecystectomy: 8 of 9 (real 7 of 9),zbinden2025cosmossurg,arXiv:2510.16240v2,p. 12
+S2,23,Cosmos-Surg-dVRK (2025; J),R2,2e,Tissue response scored,yes,in-model task success on ex vivo cholecystectomy: 8 of 9 (real 7 of 9),zbinden2025cosmossurg,arXiv:2510.16240v2,p. 12
 S2,23,Cosmos-Surg-dVRK (2025; J),R3,3a,Endoscopic images as output,yes,,zbinden2025cosmossurg,arXiv:2510.16240v2,"p. 3, Fig. 2"
 S2,23,Cosmos-Surg-dVRK (2025; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,L1 and SSIM on held-out episodes against the number of generated frames,zbinden2025cosmossurg,arXiv:2510.16240v2,"p. 3, Fig. 2"
 S2,23,Cosmos-Surg-dVRK (2025; J),R4,4a,Start from a chosen state,recorded frames,,zbinden2025cosmossurg,arXiv:2510.16240v2,"p. 1, Fig. 1"
@@ -709,7 +709,7 @@ S2,24,SurgVeo (2025; P),R2,2a,Deformation,not reported,,,,
 S2,24,SurgVeo (2025; P),R2,2b,Separation by cutting,not reported,,,,
 S2,24,SurgVeo (2025; P),R2,2c,Bleeding,not reported,,,,
 S2,24,SurgVeo (2025; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,24,SurgVeo (2025; P),R2,2e,Tissue response scored or rated,yes,"4 surgeons; environment feedback plausibility (deformation, bleeding) 3.06 at 1 s and 1.64 at 8 s, laparoscopic, baseline prompt",chen2025surgveo,arXiv:2511.01775v1,"pp. 6-7, Table 1"
+S2,24,SurgVeo (2025; P),R2,2e,Tissue response scored,yes,"4 surgeons; environment feedback plausibility (deformation, bleeding) 3.06 at 1 s and 1.64 at 8 s, laparoscopic, baseline prompt",chen2025surgveo,arXiv:2511.01775v1,"pp. 6-7, Table 1"
 S2,24,SurgVeo (2025; P),R3,3a,Endoscopic images as output,yes,,chen2025surgveo,arXiv:2511.01775v1,p. 6
 S2,24,SurgVeo (2025; P),R3,3b,Compared with real endoscopic video on a reported measure,no,rated by surgeons on a plausibility scale; no quantitative comparison with real video,chen2025surgveo,arXiv:2511.01775v1,p. 6
 S2,24,SurgVeo (2025; P),R4,4a,Start from a chosen state,recorded frames,single input frame,chen2025surgveo,arXiv:2511.01775v1,p. 2
@@ -728,7 +728,7 @@ S2,25,Cosmos-H-Dreams (2026; P),R2,2a,Deformation,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,25,Cosmos-H-Dreams (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,25,Cosmos-H-Dreams (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,25,Cosmos-H-Dreams (2026; P),R3,3a,Endoscopic images as output,yes,,gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 10
 S2,25,Cosmos-H-Dreams (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD and LPIPS on 12 held-out suturing episodes replayed from recorded actions,gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 10
 S2,25,Cosmos-H-Dreams (2026; P),R4,4a,Start from a chosen state,recorded frames,shared real conditioning frame,gamazotejero2026cosmoshdreams,arXiv:2608.24199v2,p. 10
@@ -747,7 +747,7 @@ S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2a,Deformation,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2b,Separation by cutting,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2c,Bleeding,not reported,,,,
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2e,Tissue response scored or rated,yes,3 experts: anatomy and tissue response 2.82 of 3,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 7
+S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R2,2e,Tissue response scored,yes,3 experts: anatomy and tissue response 2.82 of 3,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 7
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R3,3a,Endoscopic images as output,yes,,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 6
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD and VBench metrics on SATA,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 6
 S2,26,Cosmos-H-Surgical / SurgWorld (2025; P),R4,4a,Start from a chosen state,recorded frames,first observed frame,he2025cosmoshsurgical,arXiv:2512.23162v4,p. 5
@@ -766,7 +766,7 @@ S2,27,SurgReact (2026; P),R2,2a,Deformation,yes,tissue deformation predicted as 
 S2,27,SurgReact (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,27,SurgReact (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,27,SurgReact (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,27,SurgReact (2026; P),R2,2e,Tissue response scored or rated,yes,"tissue trajectories (Average Jaccard, position accuracy) and geometry error in the interaction region against Depth Anything 3 estimates",shi2026surgreact,arXiv:2611.39936v1,p. 7
+S2,27,SurgReact (2026; P),R2,2e,Tissue response scored,yes,"tissue trajectories (Average Jaccard, position accuracy) and geometry error in the interaction region against Depth Anything 3 estimates",shi2026surgreact,arXiv:2611.39936v1,p. 7
 S2,27,SurgReact (2026; P),R3,3a,Endoscopic images as output,yes,,shi2026surgreact,arXiv:2611.39936v1,p. 3
 S2,27,SurgReact (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"L1, PSNR, SSIM, LPIPS against held-out recordings",shi2026surgreact,arXiv:2611.39936v1,p. 7
 S2,27,SurgReact (2026; P),R4,4a,Start from a chosen state,recorded frames,five history frames,shi2026surgreact,arXiv:2611.39936v1,p. 3
@@ -785,7 +785,7 @@ S2,28,Surgical WAM (2026; P),R2,2a,Deformation,not reported,,,,
 S2,28,Surgical WAM (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,28,Surgical WAM (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,28,Surgical WAM (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,28,Surgical WAM (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,28,Surgical WAM (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,28,Surgical WAM (2026; P),R3,3a,Endoscopic images as output,yes,future video predicted jointly with actions,bao2026surgicalwam,arXiv:2608.11204v1,p. 1
 S2,28,Surgical WAM (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,not reported,,,,
 S2,28,Surgical WAM (2026; P),R4,4a,Start from a chosen state,not reported,,,,
@@ -804,7 +804,7 @@ S2,29,KineState-SWAM (2026; P),R2,2a,Deformation,yes,tissue deformation near the
 S2,29,KineState-SWAM (2026; P),R2,2b,Separation by cutting,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R2,2c,Bleeding,not reported,,,,
 S2,29,KineState-SWAM (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,29,KineState-SWAM (2026; P),R2,2e,Tissue response scored or rated,yes,perceptual error (LPIPS) restricted to interaction regions with instrument masks excluded: 0.227 to 0.144 with interaction-aware weighting,zhou2026kinestate,arXiv:2611.28871v1,"p. 9, Fig. 6"
+S2,29,KineState-SWAM (2026; P),R2,2e,Tissue response scored,yes,perceptual error (LPIPS) restricted to interaction regions with instrument masks excluded: 0.227 to 0.144 with interaction-aware weighting,zhou2026kinestate,arXiv:2611.28871v1,"p. 9, Fig. 6"
 S2,29,KineState-SWAM (2026; P),R3,3a,Endoscopic images as output,yes,,zhou2026kinestate,arXiv:2611.28871v1,p. 6
 S2,29,KineState-SWAM (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"SSIM, PSNR, LPIPS, FVD, FID on held-out ex vivo cholecystectomy clips",zhou2026kinestate,arXiv:2611.28871v1,"p. 6, Table"
 S2,29,KineState-SWAM (2026; P),R4,4a,Start from a chosen state,recorded frames,rollout starts from an initial recorded observation and robot configuration,zhou2026kinestate,arXiv:2611.28871v1,p. 3
@@ -823,7 +823,7 @@ S2,30,FoMo-FD (2026; J),R2,2a,Deformation,not reported,,,,
 S2,30,FoMo-FD (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,30,FoMo-FD (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,30,FoMo-FD (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,30,FoMo-FD (2026; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,30,FoMo-FD (2026; J),R2,2e,Tissue response scored,not reported,,,,
 S2,30,FoMo-FD (2026; J),R3,3a,Endoscopic images as output,no,"predicts frozen DINOv2 latents, not images",huang2026fomofd,arXiv:2607.27511v2,p. 2
 S2,30,FoMo-FD (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,30,FoMo-FD (2026; J),R4,4a,Start from a chosen state,not reported,,,,
@@ -842,7 +842,7 @@ S2,31,GAS (2024; J),R2,2a,Deformation,no,trained on rigid-body simulator data,li
 S2,31,GAS (2024; J),R2,2b,Separation by cutting,no,,lin2024gas,arXiv:2405.17940v1,p. 3
 S2,31,GAS (2024; J),R2,2c,Bleeding,no,,lin2024gas,arXiv:2405.17940v1,p. 3
 S2,31,GAS (2024; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,lin2024gas,arXiv:2405.17940v1,p. 3
-S2,31,GAS (2024; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,31,GAS (2024; J),R2,2e,Tissue response scored,not reported,,,,
 S2,31,GAS (2024; J),R3,3a,Endoscopic images as output,no,64x64 depth and mask images,lin2024gas,arXiv:2405.17940v1,p. 3
 S2,31,GAS (2024; J),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,31,GAS (2024; J),R4,4a,Start from a chosen state,recorded states,imagined rollouts from replayed states,lin2024gas,arXiv:2405.17940v1,p. 3
@@ -861,7 +861,7 @@ S2,32,GASv2 (2025; P),R2,2a,Deformation,no,trained on rigid-body simulator data,
 S2,32,GASv2 (2025; P),R2,2b,Separation by cutting,no,,lin2025gasv2,arXiv:2508.11200v1,p. 4
 S2,32,GASv2 (2025; P),R2,2c,Bleeding,no,,lin2025gasv2,arXiv:2508.11200v1,p. 4
 S2,32,GASv2 (2025; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,lin2025gasv2,arXiv:2508.11200v1,p. 4
-S2,32,GASv2 (2025; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,32,GASv2 (2025; P),R2,2e,Tissue response scored,not reported,,,,
 S2,32,GASv2 (2025; P),R3,3a,Endoscopic images as output,no,depth and segmentation masks from one stereo endoscope pair,lin2025gasv2,arXiv:2508.11200v1,p. 2
 S2,32,GASv2 (2025; P),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,32,GASv2 (2025; P),R4,4a,Start from a chosen state,recorded states,imagined rollouts in the learned model (DreamerV2),lin2025gasv2,arXiv:2508.11200v1,p. 7
@@ -880,7 +880,7 @@ S2,33,S2-HWM (2026; P),R2,2a,Deformation,no,trained on rigid-body simulator data
 S2,33,S2-HWM (2026; P),R2,2b,Separation by cutting,no,,zhang2026s2hwm,arXiv:2608.13103v1,p. 4
 S2,33,S2-HWM (2026; P),R2,2c,Bleeding,no,,zhang2026s2hwm,arXiv:2608.13103v1,p. 4
 S2,33,S2-HWM (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",no,,zhang2026s2hwm,arXiv:2608.13103v1,p. 4
-S2,33,S2-HWM (2026; P),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,33,S2-HWM (2026; P),R2,2e,Tissue response scored,not reported,,,,
 S2,33,S2-HWM (2026; P),R3,3a,Endoscopic images as output,no,depth observation,zhang2026s2hwm,arXiv:2608.13103v1,p. 5
 S2,33,S2-HWM (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,33,S2-HWM (2026; P),R4,4a,Start from a chosen state,not reported,,,,
@@ -899,7 +899,7 @@ S2,34,VisuoSpatial Foresight (2020; J),R2,2a,Deformation,yes,"fabric deformation
 S2,34,VisuoSpatial Foresight (2020; J),R2,2b,Separation by cutting,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R2,2c,Bleeding,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,34,VisuoSpatial Foresight (2020; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,34,VisuoSpatial Foresight (2020; J),R2,2e,Tissue response scored,not reported,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R3,3a,Endoscopic images as output,no,"RGB-D images of fabric, not endoscopic images",hoque2020vsf,arXiv:2003.09044v3,p. 1
 S2,34,VisuoSpatial Foresight (2020; J),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,34,VisuoSpatial Foresight (2020; J),R4,4a,Start from a chosen state,not reported,,,,
@@ -918,7 +918,7 @@ S2,35,Shin et al.(2019; J),R2,2a,Deformation,yes,latex sheet deformation at four
 S2,35,Shin et al.(2019; J),R2,2b,Separation by cutting,not reported,,,,
 S2,35,Shin et al.(2019; J),R2,2c,Bleeding,not reported,,,,
 S2,35,Shin et al.(2019; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,35,Shin et al.(2019; J),R2,2e,Tissue response scored or rated,not reported,,,,
+S2,35,Shin et al.(2019; J),R2,2e,Tissue response scored,not reported,,,,
 S2,35,Shin et al.(2019; J),R3,3a,Endoscopic images as output,no,"four tracked points, no images",shin2019mpc,arXiv:1902.01459v2,p. 4
 S2,35,Shin et al.(2019; J),R3,3b,Compared with real endoscopic video on a reported measure,n/a,,,,
 S2,35,Shin et al.(2019; J),R4,4a,Start from a chosen state,not reported,,,,

@@ -21,7 +21,7 @@
 | 1b Closed-loop use in the system | R1 | a policy, planner, or operator acted inside the system and its output set the next action |
 | 1c Outcome of closed-loop use scored | R1 | the outcome of that use was scored (success, reward, error, or a learned classifier) |
 | 2a Deformation, 2b Separation by cutting, 2c Bleeding, 2d Energy effect | R2 | the phenomenon is modelled (physics engine), or the source states or measures it as a result of the model |
-| 2e Tissue response scored or rated | R2 | the source scores tissue response on a stated measure or by expert rating |
+| 2e Tissue response scored | R2 | the source scores tissue response on a stated measure or by expert rating |
 | 3a Endoscopic images as output | R3 | the system outputs endoscopic images |
 | 3b Compared with real endoscopic video on a reported measure | R3 | output images are compared with real endoscopic video on a named measure |
 | 4a Start from a chosen state | R4 | any state; recorded frames or states only; or not |
