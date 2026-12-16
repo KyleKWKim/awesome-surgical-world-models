@@ -1,6 +1,6 @@
 # Requirement items (Supplementary File S2)
 
-`requirement_items.csv` records, for every row of Supplementary Tables S1 and S2, what the sources of that row report under the six requirements of the article (R1–R6). It replaces the three-level ratings (met, partially met, not met) of earlier versions. Each requirement is divided into items that can be checked against a source: 19 items, 49 rows, 931 entries.
+`requirement_items.csv` records, for every row of Supplementary Tables S1 and S2, what the sources of that row report under the six requirements of the article (R1–R6). It replaces the three-level ratings (met, partially met, not met) of earlier versions. Each requirement is divided into items that can be checked against a source: 19 items, 55 rows, 1,045 entries.
 
 ## Columns
 
@@ -48,8 +48,8 @@
 8. Evidence of a host simulator is not credited to a learned model; for models learned from simulator data, entries refer to the learned model.
 9. A phenomenon rated only together with others (for example an "environment response" score) is recorded under 2e and not under 2a–2d.
 
-The grouping of items under the six requirements is that of the article. The entries were recorded from the versions listed in `source_version`, read in December 2026. The five rows added by the final search of December 2026 (SurgGenesis, SAGA, ColonoWorld, SlipWM, SurgReact) were recorded in the same month under the same rules. The row of KineState-SWAM was read again in full in the same month and five of its entries were corrected (1a, 2a, 2e, 4a, 4b).
+The grouping of items under the six requirements is that of the article. The entries were recorded from the versions listed in `source_version`, read in December 2026. The five rows added by the final search of December 2026 (SurgGenesis, SAGA, ColonoWorld, SlipWM, SurgReact) were recorded in the same month under the same rules. The row of KineState-SWAM was read again in full in the same month and five of its entries were corrected (1a, 2a, 2e, 4a, 4b). Six further rows were added in the same month, when the search was run again in every database of the earlier searches (Surg-UniWorld, SurgDiff, KVLR, OcularWorldSim, OCT-DeformNet, Robertshaw et al.); they were recorded under the same rules, and the entries of SurgDiff come from the abstract of the published paper alone, because its full text was not available to us.
 
 ## Counts used in the article
 
-Over the 35 rows of Supplementary Table S2: 3b is `yes` in 21 rows; 1a, 1b, and 1c are all `yes` in 8 rows; 2a–2d are never all `yes`; 2c and 2d are never `yes`; 5b is never `yes`; 6a is `yes` in 1 row (SlipWM: the predicted advance of a robotic colonoscope tip against an electromagnetic tracker in phantoms, with no tissue response measured) and in no row on surgical manipulation; 6b is `yes` in 2 rows; 6c is `yes` in 5 rows.
+Over the 41 rows of Supplementary Table S2: 3b is `yes` in 24 rows; 1a, 1b, and 1c are all `yes` in 10 rows; 2a–2d are never all `yes`; 2c and 2d are never `yes`; 5b is never `yes`; 6a is `yes` in 2 rows, neither of them a model learned from surgical recordings of manipulation (SlipWM: the predicted advance of a robotic colonoscope tip against an electromagnetic tracker in phantoms, with no tissue response measured; OCT-DeformNet: the predicted surface of phantoms and ex vivo tissue under robotic palpation against optical coherence tomography on a bench, with its plans not executed); 6b is `yes` in 2 rows; 6c is `yes` in 6 rows, two of them for navigation.
