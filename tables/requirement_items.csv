@@ -542,7 +542,7 @@ S2,15,Surg-UniWorld (2026; P),R2,2e,Tissue response scored,not reported,video me
 S2,15,Surg-UniWorld (2026; P),R3,3a,Endoscopic images as output,yes,,zhou2026surguniworld,arXiv:2608.06770v1,"p. 1, Fig. 1"
 S2,15,Surg-UniWorld (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"PSNR, SSIM, LPIPS, FVD, FID on the test split of Cholec80-SurgWAM (897 clips)",zhou2026surguniworld,arXiv:2608.06770v1,"p. 7, Table II"
 S2,15,Surg-UniWorld (2026; P),R4,4a,Start from a chosen state,recorded frames,reference first frame,zhou2026surguniworld,arXiv:2608.06770v1,p. 3
-S2,15,Surg-UniWorld (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,15,Surg-UniWorld (2026; P),R4,4b,Different actions or conditions from one state,not reported,"one clip is generated under subsets of its edge, depth, and optical-flow controls, which all describe the same recorded future; no alternative action or condition is applied from one state",zhou2026surguniworld,arXiv:2608.06770v1,"p. 8, Fig. 5"
 S2,15,Surg-UniWorld (2026; P),R4,4c,Failure states produced,not reported,,,,
 S2,15,Surg-UniWorld (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
 S2,15,Surg-UniWorld (2026; P),R5,5b,Damage signal from the system,not reported,,,,
@@ -553,7 +553,7 @@ S2,15,Surg-UniWorld (2026; P),R6,6c,"Real-robot execution of a policy trained, o
 S2,16,SurgDiff (2026; J),R1,1a,Robot action as input,no,"text prompt of phase, instrument, verb, and target, or of instrument motion directions",hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 3, Fig. 2"
 S2,16,SurgDiff (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
 S2,16,SurgDiff (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,16,SurgDiff (2026; J),R2,2a,Deformation,yes,stated by the authors from generated examples; not measured,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)",p. 5
+S2,16,SurgDiff (2026; J),R2,2a,Deformation,yes,"stated by the authors in the qualitative comparison of generated examples (""realistic tissue deformation""); not measured and not scored",hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)",p. 5
 S2,16,SurgDiff (2026; J),R2,2b,Separation by cutting,not reported,cutting requested by a prompt (cut the cystic duct); separation is not reported as a result,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 4, Fig. 3"
 S2,16,SurgDiff (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,16,SurgDiff (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
@@ -569,101 +569,101 @@ S2,16,SurgDiff (2026; J),R5,5c,Safety signal from the system,not reported,,,,
 S2,16,SurgDiff (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
 S2,16,SurgDiff (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,16,SurgDiff (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R1,1a,Robot action as input,yes,44-D relative action; in the Versius hours the surgeon console input,nelson2026openh,arXiv:2604.21017v3,"pp. 2, 19"
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R1,1b,Closed-loop use in the system,no,evaluated by open-loop replay of recorded actions,nelson2026openh,arXiv:2604.21017v3,p. 22
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R1,1c,Outcome of closed-loop use scored,n/a,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R2,2a,Deformation,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R2,2b,Separation by cutting,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R2,2c,Bleeding,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R2,2e,Tissue response scored,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R3,3a,Endoscopic images as output,yes,,nelson2026openh,arXiv:2604.21017v3,p. 18
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"L1, SSIM against held-out episodes; worse on tissue scenes than on benchtop",nelson2026openh,arXiv:2604.21017v3,"pp. 18-19, Fig."
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R4,4a,Start from a chosen state,recorded frames,held-out episode start,nelson2026openh,arXiv:2604.21017v3,p. 19
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R4,4c,Failure states produced,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R5,5b,Damage signal from the system,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R5,5c,Safety signal from the system,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
-S2,17,Cosmos-H-Surgical-Simulator (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,18,SurgCast (2026; P),R1,1a,Robot action as input,yes,prospective robot actions (commanded kinematics),liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
-S2,18,SurgCast (2026; P),R1,1b,Closed-loop use in the system,not reported,closed loop drawn in the concept figure only,liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
-S2,18,SurgCast (2026; P),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,18,SurgCast (2026; P),R2,2a,Deformation,not reported,,,,
-S2,18,SurgCast (2026; P),R2,2b,Separation by cutting,not reported,,,,
-S2,18,SurgCast (2026; P),R2,2c,Bleeding,not reported,,,,
-S2,18,SurgCast (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,applied zero-shot to a cautery dataset; the energy effect is not reported as a result,liu2026surgcast,arXiv:2610.15645v1,p. 6
-S2,18,SurgCast (2026; P),R2,2e,Tissue response scored,not reported,,,,
-S2,18,SurgCast (2026; P),R3,3a,Endoscopic images as output,yes,,liu2026surgcast,arXiv:2610.15645v1,p. 5
-S2,18,SurgCast (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD and image metrics,liu2026surgcast,arXiv:2610.15645v1,p. 5
-S2,18,SurgCast (2026; P),R4,4a,Start from a chosen state,recorded frames,reference frame,liu2026surgcast,arXiv:2610.15645v1,p. 4
-S2,18,SurgCast (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
-S2,18,SurgCast (2026; P),R4,4c,Failure states produced,not reported,,,,
-S2,18,SurgCast (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
-S2,18,SurgCast (2026; P),R5,5b,Damage signal from the system,not reported,,,,
-S2,18,SurgCast (2026; P),R5,5c,Safety signal from the system,not reported,,,,
-S2,18,SurgCast (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,18,SurgCast (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
-S2,18,SurgCast (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,19,Blob representation (2026; J),R1,1a,Robot action as input,yes,robot kinematics projected to 2-D tool blobs (JIGSAWS),mennillo2026blob,publisher or repository PDF,p. 1
-S2,19,Blob representation (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
-S2,19,Blob representation (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,19,Blob representation (2026; J),R2,2a,Deformation,not reported,,,,
-S2,19,Blob representation (2026; J),R2,2b,Separation by cutting,not reported,,,,
-S2,19,Blob representation (2026; J),R2,2c,Bleeding,not reported,,,,
-S2,19,Blob representation (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,19,Blob representation (2026; J),R2,2e,Tissue response scored,not reported,,,,
-S2,19,Blob representation (2026; J),R3,3a,Endoscopic images as output,yes,,mennillo2026blob,publisher or repository PDF,p. 6
-S2,19,Blob representation (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"SSIM, PSNR, LPIPS against ground-truth frames",mennillo2026blob,publisher or repository PDF,p. 1
-S2,19,Blob representation (2026; J),R4,4a,Start from a chosen state,recorded frames,autoregressive from recorded frames,mennillo2026blob,publisher or repository PDF,p. 4
-S2,19,Blob representation (2026; J),R4,4b,Different actions or conditions from one state,not reported,,,,
-S2,19,Blob representation (2026; J),R4,4c,Failure states produced,not reported,,,,
-S2,19,Blob representation (2026; J),R5,5a,Success or task signal from the system,not reported,,,,
-S2,19,Blob representation (2026; J),R5,5b,Damage signal from the system,not reported,,,,
-S2,19,Blob representation (2026; J),R5,5c,Safety signal from the system,not reported,,,,
-S2,19,Blob representation (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,19,Blob representation (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
-S2,19,Blob representation (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R1,1a,Robot action as input,yes,"28-D action per time step: per arm translation, 6-D rotation, jaw, energy active, thumbstick",nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
-S2,20,Cosmos3-H-Dreams (2026; M),R1,1b,Closed-loop use in the system,yes,interactive teleoperated serving in real time,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description; Inference"
-S2,20,Cosmos3-H-Dreams (2026; M),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R2,2a,Deformation,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R2,2b,Separation by cutting,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R2,2c,Bleeding,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,energy activation is an input channel; its effect is not reported,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
-S2,20,Cosmos3-H-Dreams (2026; M),R2,2e,Tissue response scored,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R3,3a,Endoscopic images as output,yes,,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Output"
-S2,20,Cosmos3-H-Dreams (2026; M),R3,3b,Compared with real endoscopic video on a reported measure,no,visual review of 120 held-out cases; no quantitative measure,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Evaluation Dataset"
-S2,20,Cosmos3-H-Dreams (2026; M),R4,4a,Start from a chosen state,recorded frames,one conditioning frame,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description"
-S2,20,Cosmos3-H-Dreams (2026; M),R4,4b,Different actions or conditions from one state,yes,"rotation probes (neutral, 5 and 15 degrees) from the same frame",nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Evaluation Dataset"
-S2,20,Cosmos3-H-Dreams (2026; M),R4,4c,Failure states produced,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R5,5a,Success or task signal from the system,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R5,5b,Damage signal from the system,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R5,5c,Safety signal from the system,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
-S2,20,Cosmos3-H-Dreams (2026; M),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,21,KVLR (2026; J),R1,1a,Robot action as input,yes,"9-D articulated instrument pose (wrist translation and rotation, three joint states); in the training data the pose is reconstructed from clinical video by pose tracking, without robot logs",li2026kvlr,arXiv:2605.08712v3,"pp. 4, 8"
-S2,21,KVLR (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
-S2,21,KVLR (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,21,KVLR (2026; J),R2,2a,Deformation,not reported,,,,
-S2,21,KVLR (2026; J),R2,2b,Separation by cutting,not reported,,,,
-S2,21,KVLR (2026; J),R2,2c,Bleeding,not reported,,,,
-S2,21,KVLR (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,21,KVLR (2026; J),R2,2e,Tissue response scored,not reported,"control is scored on tool masks (Chamfer distance, temporal IoU) and frames; no measure of tissue response",li2026kvlr,arXiv:2605.08712v3,p. 9
-S2,21,KVLR (2026; J),R3,3a,Endoscopic images as output,yes,,li2026kvlr,arXiv:2605.08712v3,p. 1
-S2,21,KVLR (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"PSNR, SSIM, FID, FVD on KASA (clinical prostatectomy video)",li2026kvlr,arXiv:2605.08712v3,"p. 9, Table 2"
-S2,21,KVLR (2026; J),R4,4a,Start from a chosen state,recorded frames,reference image,li2026kvlr,arXiv:2605.08712v3,p. 4
-S2,21,KVLR (2026; J),R4,4b,Different actions or conditions from one state,yes,videos generated under different user-specified actions from the same reference image,li2026kvlr,arXiv:2605.08712v3,"p. 10, Fig. 6"
-S2,21,KVLR (2026; J),R4,4c,Failure states produced,not reported,,,,
-S2,21,KVLR (2026; J),R5,5a,Success or task signal from the system,not reported,,,,
-S2,21,KVLR (2026; J),R5,5b,Damage signal from the system,not reported,,,,
-S2,21,KVLR (2026; J),R5,5c,Safety signal from the system,not reported,,,,
-S2,21,KVLR (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
-S2,21,KVLR (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
-S2,21,KVLR (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
+S2,17,KVLR (2026; J),R1,1a,Robot action as input,no,"9-D articulated instrument pose (wrist translation and rotation, three joint states) reconstructed from clinical video by pose tracking with instrument models, without robot logs; a surrogate for the robot's action",li2026kvlr,arXiv:2605.08712v3,"pp. 2, 4, 8"
+S2,17,KVLR (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
+S2,17,KVLR (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
+S2,17,KVLR (2026; J),R2,2a,Deformation,not reported,,,,
+S2,17,KVLR (2026; J),R2,2b,Separation by cutting,not reported,,,,
+S2,17,KVLR (2026; J),R2,2c,Bleeding,not reported,,,,
+S2,17,KVLR (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
+S2,17,KVLR (2026; J),R2,2e,Tissue response scored,not reported,"control is scored on tool masks (Chamfer distance, temporal IoU) and frames; no measure of tissue response",li2026kvlr,arXiv:2605.08712v3,p. 9
+S2,17,KVLR (2026; J),R3,3a,Endoscopic images as output,yes,,li2026kvlr,arXiv:2605.08712v3,p. 1
+S2,17,KVLR (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"PSNR, SSIM, FID, FVD on KASA (clinical prostatectomy video)",li2026kvlr,arXiv:2605.08712v3,"p. 9, Table 2"
+S2,17,KVLR (2026; J),R4,4a,Start from a chosen state,recorded frames,reference image,li2026kvlr,arXiv:2605.08712v3,p. 4
+S2,17,KVLR (2026; J),R4,4b,Different actions or conditions from one state,yes,videos generated under different user-specified instrument poses from the same reference image,li2026kvlr,arXiv:2605.08712v3,"p. 10, Fig. 6"
+S2,17,KVLR (2026; J),R4,4c,Failure states produced,not reported,,,,
+S2,17,KVLR (2026; J),R5,5a,Success or task signal from the system,not reported,,,,
+S2,17,KVLR (2026; J),R5,5b,Damage signal from the system,not reported,,,,
+S2,17,KVLR (2026; J),R5,5c,Safety signal from the system,not reported,,,,
+S2,17,KVLR (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
+S2,17,KVLR (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
+S2,17,KVLR (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R1,1a,Robot action as input,yes,44-D relative action; in the Versius hours the surgeon console input,nelson2026openh,arXiv:2604.21017v3,"pp. 2, 19"
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R1,1b,Closed-loop use in the system,no,evaluated by open-loop replay of recorded actions,nelson2026openh,arXiv:2604.21017v3,p. 22
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R1,1c,Outcome of closed-loop use scored,n/a,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R2,2a,Deformation,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R2,2b,Separation by cutting,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R2,2c,Bleeding,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R2,2e,Tissue response scored,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R3,3a,Endoscopic images as output,yes,,nelson2026openh,arXiv:2604.21017v3,p. 18
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,"L1, SSIM against held-out episodes; worse on tissue scenes than on benchtop",nelson2026openh,arXiv:2604.21017v3,"pp. 18-19, Fig."
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R4,4a,Start from a chosen state,recorded frames,held-out episode start,nelson2026openh,arXiv:2604.21017v3,p. 19
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R4,4c,Failure states produced,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R5,5b,Damage signal from the system,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R5,5c,Safety signal from the system,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
+S2,18,Cosmos-H-Surgical-Simulator (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
+S2,19,SurgCast (2026; P),R1,1a,Robot action as input,yes,prospective robot actions (commanded kinematics),liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
+S2,19,SurgCast (2026; P),R1,1b,Closed-loop use in the system,not reported,closed loop drawn in the concept figure only,liu2026surgcast,arXiv:2610.15645v1,"p. 1, Fig. 1"
+S2,19,SurgCast (2026; P),R1,1c,Outcome of closed-loop use scored,not reported,,,,
+S2,19,SurgCast (2026; P),R2,2a,Deformation,not reported,,,,
+S2,19,SurgCast (2026; P),R2,2b,Separation by cutting,not reported,,,,
+S2,19,SurgCast (2026; P),R2,2c,Bleeding,not reported,,,,
+S2,19,SurgCast (2026; P),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,applied zero-shot to a cautery dataset; the energy effect is not reported as a result,liu2026surgcast,arXiv:2610.15645v1,p. 6
+S2,19,SurgCast (2026; P),R2,2e,Tissue response scored,not reported,,,,
+S2,19,SurgCast (2026; P),R3,3a,Endoscopic images as output,yes,,liu2026surgcast,arXiv:2610.15645v1,p. 5
+S2,19,SurgCast (2026; P),R3,3b,Compared with real endoscopic video on a reported measure,yes,FVD and image metrics,liu2026surgcast,arXiv:2610.15645v1,p. 5
+S2,19,SurgCast (2026; P),R4,4a,Start from a chosen state,recorded frames,reference frame,liu2026surgcast,arXiv:2610.15645v1,p. 4
+S2,19,SurgCast (2026; P),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,19,SurgCast (2026; P),R4,4c,Failure states produced,not reported,,,,
+S2,19,SurgCast (2026; P),R5,5a,Success or task signal from the system,not reported,,,,
+S2,19,SurgCast (2026; P),R5,5b,Damage signal from the system,not reported,,,,
+S2,19,SurgCast (2026; P),R5,5c,Safety signal from the system,not reported,,,,
+S2,19,SurgCast (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
+S2,19,SurgCast (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
+S2,19,SurgCast (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
+S2,20,Blob representation (2026; J),R1,1a,Robot action as input,yes,robot kinematics projected to 2-D tool blobs (JIGSAWS),mennillo2026blob,publisher or repository PDF,p. 1
+S2,20,Blob representation (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
+S2,20,Blob representation (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
+S2,20,Blob representation (2026; J),R2,2a,Deformation,not reported,,,,
+S2,20,Blob representation (2026; J),R2,2b,Separation by cutting,not reported,,,,
+S2,20,Blob representation (2026; J),R2,2c,Bleeding,not reported,,,,
+S2,20,Blob representation (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
+S2,20,Blob representation (2026; J),R2,2e,Tissue response scored,not reported,,,,
+S2,20,Blob representation (2026; J),R3,3a,Endoscopic images as output,yes,,mennillo2026blob,publisher or repository PDF,p. 6
+S2,20,Blob representation (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"SSIM, PSNR, LPIPS against ground-truth frames",mennillo2026blob,publisher or repository PDF,p. 1
+S2,20,Blob representation (2026; J),R4,4a,Start from a chosen state,recorded frames,autoregressive from recorded frames,mennillo2026blob,publisher or repository PDF,p. 4
+S2,20,Blob representation (2026; J),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,20,Blob representation (2026; J),R4,4c,Failure states produced,not reported,,,,
+S2,20,Blob representation (2026; J),R5,5a,Success or task signal from the system,not reported,,,,
+S2,20,Blob representation (2026; J),R5,5b,Damage signal from the system,not reported,,,,
+S2,20,Blob representation (2026; J),R5,5c,Safety signal from the system,not reported,,,,
+S2,20,Blob representation (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
+S2,20,Blob representation (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
+S2,20,Blob representation (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R1,1a,Robot action as input,yes,"28-D action per time step: per arm translation, 6-D rotation, jaw, energy active, thumbstick",nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
+S2,21,Cosmos3-H-Dreams (2026; M),R1,1b,Closed-loop use in the system,yes,interactive teleoperated serving in real time,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description; Inference"
+S2,21,Cosmos3-H-Dreams (2026; M),R1,1c,Outcome of closed-loop use scored,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R2,2a,Deformation,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R2,2b,Separation by cutting,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R2,2c,Bleeding,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,energy activation is an input channel; its effect is not reported,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Input"
+S2,21,Cosmos3-H-Dreams (2026; M),R2,2e,Tissue response scored,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R3,3a,Endoscopic images as output,yes,,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Output"
+S2,21,Cosmos3-H-Dreams (2026; M),R3,3b,Compared with real endoscopic video on a reported measure,no,visual review of 120 held-out cases; no quantitative measure,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Evaluation Dataset"
+S2,21,Cosmos3-H-Dreams (2026; M),R4,4a,Start from a chosen state,recorded frames,one conditioning frame,nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Description"
+S2,21,Cosmos3-H-Dreams (2026; M),R4,4b,Different actions or conditions from one state,yes,"rotation probes (neutral, 5 and 15 degrees) from the same frame",nvidia2026cosmos3hdreams,Hugging Face model card v1.0,"model card, Evaluation Dataset"
+S2,21,Cosmos3-H-Dreams (2026; M),R4,4c,Failure states produced,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R5,5a,Success or task signal from the system,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R5,5b,Damage signal from the system,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R5,5c,Safety signal from the system,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R6,6a,Physical response checked against measurement,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
+S2,21,Cosmos3-H-Dreams (2026; M),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
 S2,22,EndoWAM; CrossScope (2026; P),R1,1a,Robot action as input,no,EndoWAM generates the endoscope action itself; CrossScope predicts views,lin2026endowam,arXiv:2608.01221v1,p. 1
 S2,22,EndoWAM; CrossScope (2026; P),R1,1b,Closed-loop use in the system,not reported,,,,
 S2,22,EndoWAM; CrossScope (2026; P),R1,1c,Outcome of closed-loop use scored,not reported,,,,
@@ -951,20 +951,20 @@ S2,36,S2-HWM (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not repor
 S2,36,S2-HWM (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,evaluated in the simulator only (98.7% success),zhang2026s2hwm,arXiv:2608.13103v1,p. 1
 S2,37,OcularWorldSim (2026; J),R1,1a,Robot action as input,yes,"robot control actions in the action-conditioned mode, learned from the commands of a simulated eye (ORBIT-Surgical); the real video used for adaptation holds no actions",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 4, 8"
 S2,37,OcularWorldSim (2026; J),R1,1b,Closed-loop use in the system,yes,a policy is optimized by proximal policy optimization on imagined rollouts of the model (horizon 15),chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 7-8, Algorithm 1"
-S2,37,OcularWorldSim (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,"reward and costs enter the policy update; no outcome of the policy (success, return) is reported",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",p. 8
+S2,37,OcularWorldSim (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,"reward and costs enter the policy update; no outcome of the policy (success, return) is reported, and the ablation of the policy stage reports prediction and recognition measures only",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 8, 11, Table 8"
 S2,37,OcularWorldSim (2026; J),R2,2a,Deformation,not reported,,,,
 S2,37,OcularWorldSim (2026; J),R2,2b,Separation by cutting,not reported,,,,
 S2,37,OcularWorldSim (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,37,OcularWorldSim (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
-S2,37,OcularWorldSim (2026; J),R2,2e,Tissue response scored,not reported,"three eye surgeons rated anatomical plausibility, temporal coherence, and clinical utility; no criterion on tissue response",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",p. 11
+S2,37,OcularWorldSim (2026; J),R2,2e,Tissue response scored,not reported,"three eye surgeons rated anatomical plausibility, temporal coherence, and clinical utility; no criterion on tissue response, and instrument-tissue interaction is named only in comments without a score",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 11-12, Table 11"
 S2,37,OcularWorldSim (2026; J),R3,3a,Endoscopic images as output,yes,surgical-microscope video of cataract surgery,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",p. 4
 S2,37,OcularWorldSim (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, PSNR, SSIM, LPIPS on real cataract video",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",pp. 9-10
 S2,37,OcularWorldSim (2026; J),R4,4a,Start from a chosen state,recorded frames,rollouts start from the current observation,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",p. 7
-S2,37,OcularWorldSim (2026; J),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,37,OcularWorldSim (2026; J),R4,4b,Different actions or conditions from one state,not reported,rollouts start from states sampled in the simulator; no example of different actions or policies applied from one state is shown,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 7-8, Algorithm 1"
 S2,37,OcularWorldSim (2026; J),R4,4c,Failure states produced,not reported,,,,
-S2,37,OcularWorldSim (2026; J),R5,5a,Success or task signal from the system,yes,reward computed in the imagined rollouts,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 7-8, Algorithm 1"
+S2,37,OcularWorldSim (2026; J),R5,5a,Success or task signal from the system,yes,reward computed at each step of the rollouts that the learned model generates; the reward function is not defined and no value is reported,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 7-8, Algorithm 1"
 S2,37,OcularWorldSim (2026; J),R5,5b,Damage signal from the system,not reported,,,,
-S2,37,OcularWorldSim (2026; J),R5,5c,Safety signal from the system,yes,"safety costs (contact force, instrument velocity, distance to tissue) computed in the imagined rollouts; how they are obtained from predicted frames is not stated",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",pp. 7-8
+S2,37,OcularWorldSim (2026; J),R5,5c,Safety signal from the system,yes,"safety costs on instrument velocity and on distance to tissue, defined on the action and on the state that the learned model predicts (instrument pose, segmentation of anatomy); a third cost uses a contact force that this state does not hold and whose source is not stated; no value is reported",chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)","pp. 7-8, Eqs. 22-24, Algorithm 1"
 S2,37,OcularWorldSim (2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
 S2,37,OcularWorldSim (2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,37,OcularWorldSim (2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",no,closed-loop robotic deployment is stated as not yet possible,chen2026ocularworldsim,"IEEE Access 14, 99426-99439 (published version)",p. 12
@@ -1007,7 +1007,7 @@ S2,39,Shin et al.(2019; J),R6,6a,Physical response checked against measurement,n
 S2,39,Shin et al.(2019; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,39,Shin et al.(2019; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,"Raven IV on a latex sheet, three trials",shin2019mpc,arXiv:1902.01459v2,"p. 6, Fig. 9"
 S2,40,OCT-DeformNet (2026; P),R1,1a,Robot action as input,yes,palpation vector (commanded tool displacement of a UR5e arm) and contact point,ma2026octdeform,arXiv:2612.20335v1,"pp. 1, 6"
-S2,40,OCT-DeformNet (2026; P),R1,1b,Closed-loop use in the system,yes,an inverse planner searches palpation configurations through the learned forward model,ma2026octdeform,arXiv:2612.20335v1,p. 7
+S2,40,OCT-DeformNet (2026; P),R1,1b,Closed-loop use in the system,yes,"an inverse planner searches one palpation configuration (contact point and palpation vector) through the learned forward model; a single step, computed offline, with the plans not executed",ma2026octdeform,arXiv:2612.20335v1,"pp. 7, 17-18"
 S2,40,OCT-DeformNet (2026; P),R1,1c,Outcome of closed-loop use scored,yes,shape error of the planned surface and error of the recovered palpation vector,ma2026octdeform,arXiv:2612.20335v1,"p. 16, Table IV"
 S2,40,OCT-DeformNet (2026; P),R2,2a,Deformation,yes,surface deformation of silicone phantoms and of ex vivo chicken and porcine tissue under palpation,ma2026octdeform,arXiv:2612.20335v1,p. 1
 S2,40,OCT-DeformNet (2026; P),R2,2b,Separation by cutting,not reported,,,,
@@ -1019,7 +1019,7 @@ S2,40,OCT-DeformNet (2026; P),R3,3b,Compared with real endoscopic video on a rep
 S2,40,OCT-DeformNet (2026; P),R4,4a,Start from a chosen state,recorded states,measured pre-deformation surface,ma2026octdeform,arXiv:2612.20335v1,p. 6
 S2,40,OCT-DeformNet (2026; P),R4,4b,Different actions or conditions from one state,yes,many palpation configurations evaluated from one surface during planning,ma2026octdeform,arXiv:2612.20335v1,p. 7
 S2,40,OCT-DeformNet (2026; P),R4,4c,Failure states produced,not reported,,,,
-S2,40,OCT-DeformNet (2026; P),R5,5a,Success or task signal from the system,yes,"shape error to the target, the objective of the planner",ma2026octdeform,arXiv:2612.20335v1,p. 7
+S2,40,OCT-DeformNet (2026; P),R5,5a,Success or task signal from the system,yes,"shape error between the predicted surface and the target, the objective of the planner; a distance, with no success threshold stated",ma2026octdeform,arXiv:2612.20335v1,p. 7
 S2,40,OCT-DeformNet (2026; P),R5,5b,Damage signal from the system,not reported,,,,
 S2,40,OCT-DeformNet (2026; P),R5,5c,Safety signal from the system,not reported,,,,
 S2,40,OCT-DeformNet (2026; P),R6,6a,Physical response checked against measurement,yes,"predicted surface deformation compared with optical coherence tomography scans of three phantoms and two ex vivo tissues, on palpation configurations held out from training",ma2026octdeform,arXiv:2612.20335v1,"pp. 1, 12, Table II"
@@ -1038,9 +1038,9 @@ S2,41,Robertshaw et al.(2026; J),R3,3b,Compared with real endoscopic video on a 
 S2,41,Robertshaw et al.(2026; J),R4,4a,Start from a chosen state,recorded states,planning from the current observed state,robertshaw2026endovascular,arXiv:2604.20151v2,p. 5
 S2,41,Robertshaw et al.(2026; J),R4,4b,Different actions or conditions from one state,yes,candidate action sequences evaluated from one state during planning,robertshaw2026endovascular,arXiv:2604.20151v2,p. 5
 S2,41,Robertshaw et al.(2026; J),R4,4c,Failure states produced,not reported,,,,
-S2,41,Robertshaw et al.(2026; J),R5,5a,Success or task signal from the system,yes,predicted reward used in planning,robertshaw2026endovascular,arXiv:2604.20151v2,p. 5
+S2,41,Robertshaw et al.(2026; J),R5,5a,Success or task signal from the system,yes,"reward predicted by the model and used in planning: a step penalty, the change in path length, and a bonus at the target",robertshaw2026endovascular,arXiv:2604.20151v2,"p. 5, Eq. 1"
 S2,41,Robertshaw et al.(2026; J),R5,5b,Damage signal from the system,not reported,,,,
-S2,41,Robertshaw et al.(2026; J),R5,5c,Safety signal from the system,not reported,"tip contact force is recorded by a collision monitor of the host simulator, not by the learned model",robertshaw2026endovascular,arXiv:2604.20151v2,p. 6
+S2,41,Robertshaw et al.(2026; J),R5,5c,Safety signal from the system,not reported,"the reward holds no safety term; tip contact force is recorded by a collision monitor of the host simulator, not by the learned model",robertshaw2026endovascular,arXiv:2604.20151v2,"pp. 5-6, Eq. 1"
 S2,41,Robertshaw et al.(2026; J),R6,6a,Physical response checked against measurement,not reported,,,,
 S2,41,Robertshaw et al.(2026; J),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,41,Robertshaw et al.(2026; J),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",yes,plans executed with a robotic manipulator in a 3-D-printed vascular phantom under fluoroscopy: 68% (17 of 25) against 60% for soft actor-critic,robertshaw2026endovascular,arXiv:2604.20151v2,"p. 7, Table 2"
