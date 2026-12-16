@@ -550,18 +550,18 @@ S2,15,Surg-UniWorld (2026; P),R5,5c,Safety signal from the system,not reported,,
 S2,15,Surg-UniWorld (2026; P),R6,6a,Physical response checked against measurement,not reported,,,,
 S2,15,Surg-UniWorld (2026; P),R6,6b,Policy-ranking fidelity with a real robot,not reported,,,,
 S2,15,Surg-UniWorld (2026; P),R6,6c,"Real-robot execution of a policy trained, or a plan computed, in the system",not reported,,,,
-S2,16,SurgDiff (2026; J),R1,1a,Robot action as input,no,text-based prompts that encode a quaternion or an instrument motion direction,hao2026surgdiff,abstract of the published paper (IEEE RCAR 2026); full text not read,abstract
+S2,16,SurgDiff (2026; J),R1,1a,Robot action as input,no,"text prompt of phase, instrument, verb, and target, or of instrument motion directions",hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 3, Fig. 2"
 S2,16,SurgDiff (2026; J),R1,1b,Closed-loop use in the system,not reported,,,,
 S2,16,SurgDiff (2026; J),R1,1c,Outcome of closed-loop use scored,not reported,,,,
-S2,16,SurgDiff (2026; J),R2,2a,Deformation,not reported,,,,
-S2,16,SurgDiff (2026; J),R2,2b,Separation by cutting,not reported,,,,
+S2,16,SurgDiff (2026; J),R2,2a,Deformation,yes,stated by the authors from generated examples; not measured,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)",p. 5
+S2,16,SurgDiff (2026; J),R2,2b,Separation by cutting,not reported,cutting requested by a prompt (cut the cystic duct); separation is not reported as a result,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 4, Fig. 3"
 S2,16,SurgDiff (2026; J),R2,2c,Bleeding,not reported,,,,
 S2,16,SurgDiff (2026; J),R2,2d,"Energy effect (smoke, thermal change, coagulation)",not reported,,,,
 S2,16,SurgDiff (2026; J),R2,2e,Tissue response scored,not reported,,,,
-S2,16,SurgDiff (2026; J),R3,3a,Endoscopic images as output,yes,surgical video generated from a single endoscopic image,hao2026surgdiff,abstract of the published paper (IEEE RCAR 2026); full text not read,abstract
-S2,16,SurgDiff (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,not reported,the abstract reports a comparison with earlier generators and names no measure,hao2026surgdiff,abstract of the published paper (IEEE RCAR 2026); full text not read,abstract
-S2,16,SurgDiff (2026; J),R4,4a,Start from a chosen state,recorded frames,a single endoscopic image,hao2026surgdiff,abstract of the published paper (IEEE RCAR 2026); full text not read,abstract
-S2,16,SurgDiff (2026; J),R4,4b,Different actions or conditions from one state,not reported,,,,
+S2,16,SurgDiff (2026; J),R3,3a,Endoscopic images as output,yes,eight-frame clips of laparoscopic cholecystectomy at 160 x 256,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)",p. 4
+S2,16,SurgDiff (2026; J),R3,3b,Compared with real endoscopic video on a reported measure,yes,"FVD, FID, KID, IS on CholecT50 (10% of 3,019 clips held out)",hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 5, Table I"
+S2,16,SurgDiff (2026; J),R4,4a,Start from a chosen state,recorded frames,a single endoscopic image,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)",p. 1
+S2,16,SurgDiff (2026; J),R4,4b,Different actions or conditions from one state,yes,three text prompts from the same initial image,hao2026surgdiff,"IEEE RCAR 2026, pp. 406-411 (published version)","p. 6, Fig. 5"
 S2,16,SurgDiff (2026; J),R4,4c,Failure states produced,not reported,,,,
 S2,16,SurgDiff (2026; J),R5,5a,Success or task signal from the system,not reported,,,,
 S2,16,SurgDiff (2026; J),R5,5b,Damage signal from the system,not reported,,,,
