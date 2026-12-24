@@ -2,6 +2,15 @@
 
 Additions and corrections to the literature tables, the role map, and the schema, newest first.
 
+## 2026-12-18 (public companion repository)
+
+- **No row, value, or count changes.** The tables, the requirement items, and the schema are those of the article as submitted (manuscript commit da79b6f, which reads this repository at ba6844a).
+- **README.** Rewritten as the public entry point: the article, the six requirements, the seven roles, lists of the surgical world models, physics-based simulators, public datasets, and related reviews with links to each source, and a table that gives the number of every file in the article (Supplementary Tables 1, 4, 6, 7, 8, and 9, Supplementary Data 1 and 2). File names and the internal labels S1 to S5 are kept so that existing links and scripts keep working.
+- **Paper lists.** `scripts/build_paper_list.py` builds the lists of the README from the tables and `references/references.bib` (the 150 references cited in the tables, copied from the bibliography of the article). `tables/related_reviews.tex` holds the rows of Supplementary Table 1 of the article.
+- **Figures and PDF.** `figures/` (the role map, the data figure, and the schema figure) and `tables/supplementary_tables_S1-S4.pdf` are removed: they were drawings of earlier drafts, and the PDF had not been rebuilt since the changes of December 2026. The figures of the article and its Supplementary Information will be added on publication.
+- **Governance checklist.** The row on regulatory evidence adds the FDA draft guidance of September 2026 on robotically assisted surgical devices and the FDA discussion paper of November 2026 on autonomous and remote teleoperation capabilities, as in Supplementary Table 9 of the article (added there on 2026-12-18); the two documents are added to its references.
+- **Contributions.** `CONTRIBUTING.md`, issue templates for a suggested paper and a correction, and `CITATION.cff` added.
+
 ## v4, 2026-12-17 (use of the term world model)
 
 - **Wording only; no row, value or count changes.** The article keeps its narrower sense of world model (a learned model that takes the state and an action the agent can choose and predicts the next state) and now acknowledges that the term is also used for video generation models conditioned on text or on no control signal. Systems are no longer judged as "not a world model" or as "generators"; the tables name the input each system takes. S2: the caption reads "surgical world models and conditioned video generation models", the first group is headed "Conditioned on text or on nothing" (was "Generators without an action"), and the assessment of SAW reads "lowest CD-FVD of the four models compared in its source" (was "best controllable generator"; checked against Table 1 of arXiv 2603.13024).

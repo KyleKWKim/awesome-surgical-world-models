@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the review article. The full reference will be added on publication."
+title: "Surgical World Models as Training Simulators: literature tables, requirement items, and episode schema"
+type: dataset
+authors:
+  - family-names: Kim
+    given-names: Kyungwon
+  - family-names: Oh
+    given-names: Namkee
+  - family-names: Jung
+    given-names: Kyu-Hwan
+repository-code: "https://github.com/KyleKWKim/surgical-world-model-tables"
+license: CC-BY-4.0
+keywords:
+  - surgical robotics
+  - world models
+  - surgical simulation
+  - robot learning
+  - surgical data science
+preferred-citation:
+  type: article
+  title: "World models as training simulators for surgical robots"
+  authors:
+    - family-names: Kim
+      given-names: Kyungwon
+    - family-names: Oh
+      given-names: Namkee
+    - family-names: Jung
+      given-names: Kyu-Hwan
+  year: 2026
