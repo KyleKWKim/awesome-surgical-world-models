@@ -8,7 +8,7 @@ The article reviews physics-based surgical simulators, world models in general r
 
 ## At a glance
 
-**Role map.** Seven roles a world model can play in robot learning, with representative general-robotics results (top) and the surgical systems that hold each role (middle and bottom). Hatched cells are roles that no surgical system had filled as of December 2026.
+**Role map.** Seven roles a world model can play in robot learning, with representative general-robotics results (top) and the surgical systems that hold each role (middle and bottom). Red cells are roles that no surgical system had filled as of December 2026.
 
 ![Role map of world models in robot learning](figures/role_map.png)
 
