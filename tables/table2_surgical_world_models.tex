@@ -45,7 +45,7 @@ System (year) & Backbone & Conditioning & Training data (scale) & Role & Evaluat
 \endlastfoot
 \multicolumn{10}{l}{\emph{Conditioned on text or on nothing}} \\
 Endora (2024; J) \citep{li2024endora}; SurGen (P) \citep{cho2024surgen}; Bora (P) \citep{sun2024bora}; MedSora (2026; J) \citep{wang2024medsora} & video diffusion / DiT; Mamba & none / text & Cholec80-class clinical video (tens of h) & -- & FVD and image metrics & OL & \no & \no & appearance priors only \\
-GenSurgery / GSViT (2024; P) \citep{schmidgall2024gsvit} & forward-predictive ViT & none & $\sim$680 h web surgical video & -- & next-frame prediction as pre-training; reported results are run time and phase recognition & -- & \no & \no & largest pre-training corpus \\
+GenSurgery / GSViT (2024; P) \citep{schmidgall2024gsvit} & forward-predictive ViT & none & $\sim$680 h web surgical video & -- & next-frame prediction as pretraining; reported results are run time and phase recognition & -- & \no & \no & largest pretraining corpus \\
 \midrule
 \multicolumn{10}{l}{\emph{Pseudo-action conditioning}} \\
 VISAGE (2024; J) \citep{yeganeh2024visage} & diffusion & action-triplet graph & CholecT50 & (b)$^\dagger$ & FVD, PSNR, LPIPS, SSIM; no downstream task reported & OL & \no & \no & semantic control \\
