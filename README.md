@@ -1,50 +1,269 @@
-# Surgical world models as training simulators: literature tables, role map, and episode schema
+# Surgical World Models as Training Simulators
 
-Companion material for the review article
+A curated, maintained list of **surgical world models, physics-based surgical simulators, and public surgical datasets**, read against what a training simulator for surgical robots has to provide. It is the companion repository of the review article
 
-> Kim, K., Oh, N., and Jung, K.-H. *World models as training simulators for surgical robots.* Manuscript in preparation.
+> Kyungwon Kim, Namkee Oh, and Kyu-Hwan Jung. **World models as training simulators for surgical robots.** *Review article.* The full reference will be added here when the article is published.
 
-The article reviews physics-based surgical simulators, world models in general robot learning, and surgical world models against six requirements for a training simulator, and assembles published work into a roadmap to "simulation-grade" surgical data. This repository holds the parts of that work that are meant to be updated after publication.
-
-## At a glance
-
-**Role map.** Seven roles a world model can play in robot learning, with representative general-robotics results (top) and the surgical systems that hold each role (middle and bottom). Red cells are roles that no surgical system had filled as of December 2026.
-
-![Role map of world models in robot learning](figures/role_map.png)
-
-**The data behind surgical world models.** (A) Training-corpus size for representative world models and for Open-H-Embodiment, the largest open surgical-robot corpus. (B) Composition of Open-H-Embodiment by realism tier and by modality. (C) Presence of each channel a training simulator requires in twelve public surgical datasets.
-
-![The data behind surgical world models](figures/data_behind_surgical_world_models.png)
-
-The episode schema, acquisition tiers, and hardware-in-the-loop cycle are drawn in [`figures/simulation_grade_data.pdf`](figures/simulation_grade_data.pdf) (Figure 4 of the article).
+Every system listed here was read in its full text and recorded item by item, with the page of the source, against the six requirements of the article. The inventory is dated **December 2026**, the month of the final literature search of the article; later work is added with its date (see [Updates](#updates-and-contributions)).
 
 ## Contents
 
-| Path | Content |
-|---|---|
-| `tables/supplementary_tables_S1-S4.pdf` | Supplementary Tables S1–S4 as submitted: physics-based surgical simulators (S1), surgical world models on the role map (S2), public surgical datasets and the channels a training simulator requires (S3), and the episode schema by acquisition tier (S4) |
-| `tables/*.tex` | LaTeX sources of the four tables |
-| `figures/role_map.pdf`, `.png` | Role map of world models in robot learning (Figure 2 of the article) |
-| `figures/data_behind_surgical_world_models.pdf`, `.png` | The data behind surgical world models (Figure 3 of the article) |
-| `figures/simulation_grade_data.pdf` | Episode schema, acquisition tiers, and the hardware-in-the-loop cycle (Figure 4 of the article) |
-| `tables/requirement_items.csv`, `tables/requirement_items.md` | What the sources of every row of S1 and S2 report under requirements R1–R6, item by item, with the page of the source (Supplementary File S2); definitions and recording rules in the `.md` file |
-| `schema/episode_schema.json` | The simulation-grade episode schema (Supplementary File S1): field names, data types, units, minimum rates, synchronization tolerances, and the value source of each feature |
-| `governance/table_S5_governance_checklist.md` | Supplementary Table S5: governance checklist |
-| `CHANGELOG.md` | Additions and corrections after the cut-off date, with their dates |
+- [The article in brief](#the-article-in-brief)
+- [Six requirements for a training simulator](#six-requirements-for-a-training-simulator)
+- [Seven roles of a world model in robot learning](#seven-roles-of-a-world-model-in-robot-learning)
+- [Surgical world models](#surgical-world-models)
+- [Physics-based surgical simulators](#physics-based-surgical-simulators)
+- [Public surgical datasets](#public-surgical-datasets)
+- [Related reviews](#related-reviews)
+- [Data and files](#data-and-files)
+- [Updates and contributions](#updates-and-contributions)
+- [Citation](#citation)
 
-## Cut-off date and updates
+## The article in brief
 
-The inventory in the article is dated **December 2026**, the month of the final literature search. Systems and datasets that appear after that date are added to the tables here and recorded in `CHANGELOG.md`; the requirements, the role map, and the gates of the article are the fixed criteria against which they are read. The first commit of this repository (2026-11-25, `v1.0-submission` in `CHANGELOG.md`) holds the files that accompany the submitted manuscript.
+A surgical robot learning autonomous behaviour encounters states beyond recorded demonstrations and cannot explore them in patients. World models predict how a scene responds to actions and could serve as training simulators. Those learned from surgical recordings reproduce endoscopic appearance, yet none has produced a policy transferred to hardware. Judged against six requirements, public recordings lack realized actions, failure transitions, tissue response, and outcomes, so simulator safety remains unverified.
 
-Corrections and additions are welcome through issues or pull requests. Please include a citable source for any number.
+The article uses *world model* in a narrow sense: a learned model that takes the current state and an action the policy can choose, in the action space of the robot, and predicts the next state. It also acknowledges that the term is widely used for video generation models conditioned on text or on no control signal, and the lists below include those models under the input each one takes.
+
+## Six requirements for a training simulator
+
+| | Requirement | What the simulator must provide |
+|---|---|---|
+| R1 | Action-conditioned transition | the consequence of any action of the policy from the current state, in the action space of the target robot |
+| R2 | Tissue, fluid, and energy physics | deformation, separation under cutting, bleeding, smoke, and the thermal spread that constitutes injury |
+| R3 | Visual realism | wet specular surfaces, narrow-field illumination, and smoke and fluid on the lens, close enough to match real endoscopic video |
+| R4 | Reset, variation, and failure coverage | a return to a state to try a different action, variation of anatomy and instruments, and failure and recovery |
+| R5 | Reward, termination, and safety signals | whether the task succeeded, whether tissue was damaged, and whether a safety boundary was crossed |
+| R6 | Verification | a check against measurement: the physical response against bench recordings, and the whole system by policy-ranking fidelity and by the transfer of a policy trained in it |
+
+R1 to R6 are broken down into 19 items that can each be checked against a source (for example *1a Robot action as input*, *2e Tissue response scored*, *6a Physical response checked against measurement*). Their definitions and recording rules are in [`tables/requirement_items.md`](tables/requirement_items.md), and the record of every system is in [`tables/requirement_items.csv`](tables/requirement_items.csv).
+
+## Seven roles of a world model in robot learning
+
+A role is defined by where the model is used in robot learning. The article draws them as a role map, with published results in general robotics and the surgical systems that hold each role.
+
+| Role | Used | A system is assigned when |
+|---|---|---|
+| (a) Policy evaluation | to score a fixed policy in place of trials on the robot | a fixed policy is scored in the model |
+| (b) Data generation | to generate demonstrations | the output is used as supervised training data |
+| (c) Reinforcement-learning environment | as the environment in which the policy acts, receives reward, and is updated | the policy is updated from reward on rollouts in the model |
+| (d) Reward model | as the reward | the output is used as the reward |
+| (e) Inside the policy | inside the policy, trained together with its action output | the action generated by the model drives the robot |
+| (f) Planning at decision time | as the look-ahead of a planner | the model scores candidate actions before one is executed |
+| (g) Runtime monitoring | as the expected course of execution | the prediction is compared with the observation during execution |
+
+## Surgical world models
+
+Surgical world models and conditioned video generation models, grouped as in Supplementary Table 6 of the article (41 rows). The full table, with backbone, training data, evaluation, evidence grade, closed-loop use, and real-robot involvement, is [`tables/table2_surgical_world_models.tex`](tables/table2_surgical_world_models.tex).
+
+Marks in the role column: † augmentation for perception models, not for robot policies; ‡ endoscope or endovascular navigation, outside the manipulation scope; § evaluation of a general video model by surgeons, no role assigned; ¶ role intended by the authors, no policy yet scored in the model or executed from it; ‖ the model acts as the policy inside its host simulator; -- no role on the map.
+
+<!-- BEGIN:world-models -->
+#### Conditioned on text or on nothing
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| Endora (2024); SurGen; Bora; MedSora (2026) | [Endora: video generation models as endoscopy simulators](https://arxiv.org/abs/2403.11050), *Medical Image Computing and Computer Assisted Intervention (MICCAI)*<br>[SurGen: text-guided diffusion model for surgical video generation](https://arxiv.org/abs/2408.14028), *arXiv preprint*<br>[Bora: biomedical generalist video generation model](https://arxiv.org/abs/2407.08944), *arXiv preprint*<br>[MedSora: optical flow representation alignment Mamba diffusion model for medical video generation](https://doi.org/10.1109/TMM.2026.3701199), *IEEE Trans. Multimedia* | none / text | – |
+| GenSurgery / GSViT (2024) | [General surgery vision transformer: a video pre-trained foundation model for general surgery](https://arxiv.org/abs/2403.05949), *arXiv preprint* | none | – |
+
+#### Pseudo-action conditioning
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| VISAGE (2024) | [VISAGE: video synthesis using action graphs for surgery](https://doi.org/10.1007/978-3-031-77610-6_14), *MICCAI 2024 Workshop on Embodied AI and Robotics for HealTHcare (EARTH)* | action-triplet graph | (b)† |
+| SurgSora (2025) | [SurgSora: decoupled RGBD-flow diffusion model for controllable surgical video generation](https://arxiv.org/abs/2412.14018), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | user trajectory → optical flow | (b)† |
+| HieraSurg (2025) | [HieraSurg: hierarchy-aware diffusion model for surgical video generation](https://arxiv.org/abs/2506.21287), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | phase + triplet → panoptic seg. | (b)† |
+| SG2VID (2025) | [SG2VID: scene graphs enable fine-grained control for video synthesis](https://arxiv.org/abs/2506.03082), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | scene graph | (b)† |
+| SurgWM (2025) | [Surgical vision world model](https://doi.org/10.1007/978-3-032-08009-7_1), *Data Engineering in Medical Imaging (DEMI), MICCAI 2025 Workshop* | latent action | – |
+| SurgTransfer (2026) | [SurgTransfer: Multi-step latent action modeling for action transfer in surgical world model](https://arxiv.org/abs/2611.05443), *arXiv preprint* | 32-D latent action | – |
+| Suturing WM (2025) | [Towards suturing world models: learning predictive models for robotic surgical tasks](https://arxiv.org/abs/2503.12531), *arXiv preprint* | text/phase | – |
+| SAW (2026) | [SAW: Toward a surgical action world model via controllable and scalable video generation](https://doi.org/10.1007/978-3-032-38236-8_43), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | 2-D tool-tip trajectory, affordance, text | (b)† |
+| SurgVista (2026) | SurgVista: Long-horizon surgical world modeling with plausible instrument-tissue dynamics, *Advances in Neural Information Processing Systems (NeurIPS)* | instrument keypoint trajectories in the image, text | – |
+| SWoMo (2026) | [SWoMo: Neuro-symbolic world model for cataract surgery simulation](https://arxiv.org/abs/2605.16530), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | symbolic state | (b)† |
+| SurgGenesis (2026) | [SurgGenesis: a generative surgical world model for future-aware surgical understanding](https://arxiv.org/abs/2611.32054), *arXiv preprint* | text (phase, instrument–verb–target), motion cues in text | (b)† |
+| SAGA (2026) | [SAGA: a surgical agentic generation architecture for perception-in-the-loop controllable video generation](https://arxiv.org/abs/2611.37029), *arXiv preprint* | instrument trajectory in the image | – |
+| Surg-UniWorld (2026) | [Surg-UniWorld: a unified surgical world model with multimodal control experts](https://arxiv.org/abs/2608.06770), *arXiv preprint* | text, first frame, and semantic masks of instruments and tissue for every frame; optional edge, depth, and optical-flow sequences | – |
+| SurgDiff (2026) | [SurgDiff: image-conditioned cascade diffusion with text guidance for surgical video synthesis](https://doi.org/10.1109/RCAR70436.2026.11765227), *IEEE International Conference on Real-time Computing and Robotics (RCAR)* | one endoscopic image and a text prompt, either of phase, instrument, verb, and target (a “quaternion” in the source) or of instrument motion directions, through switchable ControlNet heads | – |
+| KVLR (2026) | [From articulated kinematics to routed visual control for action-conditioned surgical video generation](https://arxiv.org/abs/2605.08712), *Advances in Neural Information Processing Systems (NeurIPS)* | 9-D articulated instrument pose (wrist translation and rotation, three joint states), rendered as five image-aligned maps; reference image, text | – |
+
+#### Kinematics-conditioned prediction
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| Cosmos-H-Surgical-Simulator (2026) | [Open-H-Embodiment: A large-scale dataset for enabling foundation models in medical robotics](https://arxiv.org/abs/2604.21017), *arXiv preprint* | Open-H 44-D relative action (source frame not stated; Versius, 50% of compute: console input), 9 embodiments | (a)¶ |
+| SurgCast (2026) | [SurgCast: Action-conditioned future skeletons for controllable surgical world models](https://arxiv.org/abs/2610.15645), *arXiv preprint* | commanded kinematics | (a)¶ |
+| Blob representation (2026) | [Blob representation of robotic surgical scenes for position-aware video generation](https://doi.org/10.1007/s11548-026-03719-8), *Int. J. Comput. Assist. Radiol. Surg.* | 3-D kinematics projected to 2-D tool blobs | – |
+| Cosmos3-H-Dreams (2026) | [Cosmos3-H-Dreams: model card, version 1.0](https://huggingface.co/nvidia/Cosmos3-H-Dreams), *Technical report or web page* | 28-D action (per arm: translation, 6-D rotation, jaw, energy, thumbstick) | (a)¶ |
+| EndoWAM; CrossScope (2026) | [EndoWAM: A grounded world-action model for generalizable endoscopic navigation](https://arxiv.org/abs/2608.01221), *arXiv preprint*<br>[CrossScope: A role-asymmetric world model for joint dual-scope surgical video prediction](https://arxiv.org/abs/2608.03211), *arXiv preprint* | endoscope motion | (e)‡ |
+| Bronchoscopy agents (2026) | [Long-short term agents for pure-vision bronchoscopy robotic autonomy](https://arxiv.org/abs/2603.07909), *arXiv preprint* | seven discrete bronchoscope actions | (f)‡ |
+| ColonoWorld (2026) | [ColonoWorld: camera-controlled full-procedure colonoscopy video generation](https://arxiv.org/abs/2611.30372), *arXiv preprint* | camera trajectory recovered from video; coarse 3-D tube of the colon | –‡ |
+| SlipWM (2026) | [SlipWM: a transmission-aware world model for robotic colonoscopy](https://arxiv.org/abs/2612.08226), *arXiv preprint* | operator commands, motor encoders, optical flow | (g)‡ |
+
+#### Evaluators (role a) and a zero-shot expert evaluation
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| Cosmos-Surg-dVRK (2025) | [Cosmos-Surg-dVRK: World foundation model-based automated online evaluation of surgical robot policy learning](https://doi.org/10.1109/LRA.2026.3675962), *IEEE Robot. Autom. Lett.* | relative Cartesian action, 12→12 frames | (a) |
+| SurgVeo (2025) | [How far are surgeons from surgical world models? A pilot study on zero-shot surgical video generation with expert assessment](https://arxiv.org/abs/2511.01775), *arXiv preprint* | text | –§ |
+| Cosmos-H-Dreams (2026) | [NVIDIA Cosmos-H-Dreams: Real-time generative physics simulation for surgical robotics](https://arxiv.org/abs/2608.24199), *arXiv preprint* | kinematics; console / VR / policy | (a) |
+
+#### Data generators (role b)
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| Cosmos-H-Surgical / SurgWorld (2025) | [Cosmos-H-Surgical: Learning surgical robot policies from videos via world modeling](https://arxiv.org/abs/2512.23162), *arXiv preprint* | text; pseudo-kinematics via IDM | (b) |
+| SurgReact (2026) | [From actions to reactions: learning instrument-conditioned tissue geometry for surgical world modeling](https://arxiv.org/abs/2611.39936), *arXiv preprint* | dual-arm kinematics (20-D) | (b) |
+
+#### World–action models (role e)
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| Surgical WAM (2026) | [Surgical WAM: A world-action model for data-efficient surgical robot learning](https://arxiv.org/abs/2608.11204), *arXiv preprint* | joint video–action denoising | (e) |
+| KineState-SWAM (2026) | [KineState-SWAM: a surgical world action model with explicit kinematics and causal interaction dynamics](https://arxiv.org/abs/2611.28871), *arXiv preprint* | joint trajectories, generated by the model or supplied | (e)¶ |
+
+#### Runtime monitors (role g)
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| FoMo-FD (2026) | [Failure detection for surgical robot imitation policies via flow-matching world modeling](https://doi.org/10.1109/LRA.2026.3761270), *IEEE Robot. Autom. Lett.* | robot action | (g) |
+
+#### Models trained on physics-simulator or benchtop data (roles c and f)
+
+| System | Paper | Conditioning | Role |
+|---|---|---|---|
+| GAS (2024) | [World models for general surgical grasping](https://doi.org/10.15607/RSS.2024.XX.041), *Proceedings of Robotics: Science and Systems (RSS)* | discrete Cartesian steps, rotation, gripper | (c) |
+| GASv2 (2025) | [Visuomotor grasping with world models for surgical robots](https://arxiv.org/abs/2508.11200), *arXiv preprint* | nine discrete actions | (c) |
+| S2-HWM (2026) | [S2-HWM: sparse event-structured hierarchical world model for long-horizon surgical robot manipulation](https://arxiv.org/abs/2608.13103), *arXiv preprint* | discrete Cartesian steps, yaw, gripper | (c) |
+| OcularWorldSim (2026) | [OcularWorldSim: a visual world model for ophthalmic microsurgery with sim-to-real transfer learning](https://doi.org/10.1109/ACCESS.2026.3684562), *IEEE Access* | 6-D instrument velocity in the action-conditioned mode | (c)¶ |
+| VisuoSpatial Foresight (2020) | [VisuoSpatial Foresight for multi-step, multi-task fabric manipulation](https://doi.org/10.15607/RSS.2020.XVI.034), *Proceedings of Robotics: Science and Systems (RSS)* | pick point and pull vector (4-D) | (f) |
+| Shin et al. (2019) | [Autonomous tissue manipulation via surgical robot using learning based model predictive control](https://doi.org/10.1109/ICRA.2019.8794159), *2019 International Conference on Robotics and Automation (ICRA)* | robot control inputs | (f) |
+| OCT-DeformNet (2026) | [Optical coherence tomography guided hierarchical global-to-local data-driven tissue deformation framework for robotic palpation planning](https://arxiv.org/abs/2612.20335), *arXiv preprint* | palpation vector (commanded tool displacement) and contact point | (f) |
+| Robertshaw et al. (2026) | [Toward safe autonomous robotic endovascular interventions using world models](https://doi.org/10.1109/IROS61738.2026.11777161), *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)* | rotation and translation speeds of guidewire and catheter | (f)‡ |
+
+#### Role (c) with a world model learned from surgical recordings; role (d) as a training reward; role (f) for manipulation with a model learned from surgical video: no surgical publication found
+<!-- END:world-models -->
+
+## Physics-based surgical simulators
+
+Supplementary Table 4 of the article. Rendering, throughput, sim-to-real evidence, and assessment are in [`tables/table1_physics_simulators.tex`](tables/table1_physics_simulators.tex).
+
+<!-- BEGIN:simulators -->
+| Simulator | Paper | Engine | Tissue model |
+|---|---|---|---|
+| dVRL (2019) | [Open-sourced reinforcement learning environments for surgical robotics](https://arxiv.org/abs/1903.02090), *arXiv preprint* | V-REP | rigid |
+| AMBF (2019) + suturing env. (2022) | A real-time dynamic simulator and an associated front-end representation format for simulating complex robots and environments, *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*<br>Open simulation environment for learning and practice of robot-assisted surgical suturing, *IEEE Robot. Autom. Lett.* | Bullet | rigid bodies; thread as linked bodies |
+| UnityFlexML (2020) | Soft tissue simulation environment to learn manipulation tasks in autonomous robotic surgery, *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)* | Unity + FleX | PBD soft tissue |
+| SurRoL (2021); v2 human-in-loop (2023); MPM branch (2024) | [SurRoL: an open-source reinforcement learning centered and dVRK compatible platform for surgical robot learning](https://arxiv.org/abs/2108.13035), *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*<br>Human-in-the-loop embodied intelligence with interactive simulation environment for surgical robot learning, *IEEE Robot. Autom. Lett.*<br>[Efficient physically-based simulation of soft bodies in embodied environment for surgical robot](https://arxiv.org/abs/2402.01181), *arXiv preprint* | PyBullet; Taichi MPM | rigid (10 tasks; more in v2); MPM in branch |
+| SurgVLA-Bench (2026) | [SurgVLA-Bench: Towards evaluating vision-language-action models for laparoscopic surgical robotics](https://doi.org/10.1007/978-3-032-38470-6_30), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | PyBullet (SurRoL) | rigid; grasp by a task-specific binding rule in place of contact |
+| LapGym (2023) | LapGym – an open source framework for reinforcement learning in robot-assisted laparoscopic surgery, *J. Mach. Learn. Res.* | SOFA (FEM) | FEM tissue |
+| Surgical Gym (2024) | [Surgical Gym: a high-performance GPU-based platform for reinforcement learning with surgical robots](https://doi.org/10.1109/ICRA57147.2024.10610448), *IEEE International Conference on Robotics and Automation (ICRA)* | Isaac Gym | rigid |
+| ORBIT-Surgical (2024); SurgicAI; SuFIA-BC | ORBIT-Surgical: an open-simulation framework for learning surgical augmented dexterity, *IEEE International Conference on Robotics and Automation (ICRA)*<br>SurgicAI: a hierarchical platform for fine-grained surgical policy learning and benchmarking, *Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track*<br>[SuFIA-BC: generating high quality demonstration data for visuomotor policy learning in surgical subtasks](https://doi.org/10.1109/ICRA55743.2025.11127797), *IEEE International Conference on Robotics and Automation (ICRA)* | Isaac Sim | rigid; thread deformable |
+| FF-SRL (2024) | [FF-SRL: high performance GPU-based surgical simulation for robot learning](https://doi.org/10.1109/IROS58592.2024.10801658), *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)* | NVIDIA Warp | XPBD tissue |
+| CRESSim / -MPM / -Neo (2024–26) | [A realistic surgical simulator for non-rigid and contact-rich manipulation in surgeries with the da Vinci Research Kit](https://doi.org/10.1109/UR61395.2024.10597513), *International Conference on Ubiquitous Robots (UR)*<br>[CRESSim-MPM: a material point method library for surgical soft body simulation with cutting and suturing](https://doi.org/10.1109/IROS60139.2025.11247388), *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*<br>[CRESSim-Neo: a batched GPU simulation engine for surgical robotics and robot learning](https://arxiv.org/abs/2608.25192), *arXiv preprint* | PhysX 5; MPM; batched GPU | PBD/MPM tissue; cutting (CRESSim, -MPM); blood as a fluid (CRESSim, -Neo); thermal coagulation (-Neo) |
+| Isaac for Healthcare (2025) + Medical Physics Sim. (2026) | [Isaac for Healthcare: developer framework for AI healthcare robotics](https://github.com/isaac-for-healthcare), *Technical report or web page*<br>[NVIDIA Medical Physics Simulation (Isaac for Healthcare): GPU-native endoluminal and surgical soft-tissue simulation](https://developer.nvidia.com/blog/developing-healthcare-robotics-with-gpu-native-medical-physics-simulation/), *Technical report or web page* | Newton | tetrahedral PBD; cutting, clipping, diathermy with thermal diffusion |
+| RGB-D tetrahedralization (2026) | [Contact-stable deformable tissue simulation using implicit integration and live-pose grasp constraints for laparoscopic surgery robot policy evaluation](https://arxiv.org/abs/2609.25642), *arXiv preprint* | Newton (VBD); Isaac Sim (PhysX FEM) | implicit FEM, tetrahedral, 13 organs |
+| DeformerNet (2022–23); DefGoalNet (2024) | [Learning Visual Shape Control of Novel 3D Deformable Objects from Partial-View Point Clouds](https://doi.org/10.1109/ICRA46639.2022.9812215), *2022 International Conference on Robotics and Automation (ICRA)*<br>[DeformerNet: Learning Bimanual Manipulation of 3D Deformable Objects](https://doi.org/10.48550/arXiv.2305.04449), *arXiv preprint*<br>[DefGoalNet: Contextual Goal Learning from Demonstrations for Deformable Object Manipulation](https://doi.org/10.1109/ICRA57147.2024.10610109), *2024 IEEE International Conference on Robotics and Automation (ICRA)* | Isaac Gym | FEM soft body (DeformerNet) |
+| PBD suturing + MPM tissue (2026) | [Simulation of surgical suturing using position-based dynamics and the material point method for robot reinforcement learning](https://doi.org/10.1109/BioRob66782.2026.11681209), *IEEE RAS/EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)* | custom | PBD thread + MPM tissue |
+<!-- END:simulators -->
+
+## Public surgical datasets
+
+Supplementary Table 7 of the article. The table records, dataset by dataset, which channel a training simulator needs is present (video, commanded action, measured state, force, deformation ground truth, failure, outcome, and others): see [`tables/table3_datasets.tex`](tables/table3_datasets.tex).
+
+<!-- BEGIN:datasets -->
+| Dataset | Paper | Setting | Scale | Licence |
+|---|---|---|---|---|
+| JIGSAWS (2014) | JHU-ISI gesture and skill assessment working set (JIGSAWS): a surgical activity dataset for human motion modeling, *MICCAI Workshop: Modeling and Monitoring of Computer Assisted Interventions (M2CAI)* | benchtop, 3 tasks | 8 surgeons, 103 trials | research |
+| ROSMA (2023) | [A surgical dataset from the da Vinci Research Kit for task automation and recognition](https://doi.org/10.1109/ICECCME57830.2023.10253032), *2023 3rd International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)* | benchtop, 3 dVRK tasks | 206 trials, 12 subjects | CC BY 4.0 |
+| DESK (2019) | DESK: a robotic activity dataset for dexterous surgical skills transfer to medical robots, *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)* | benchtop peg transfer | 480 transfers (252 simulated) | unknown (public) |
+| Cholec80 / CholecT50 (2017/22) | EndoNet: a deep architecture for recognition tasks on laparoscopic videos, *IEEE Trans. Med. Imaging*<br>Rendezvous: attention mechanisms for the recognition of surgical action triplets in endoscopic videos, *Med. Image Anal.* | clinical lap. chole | 80 videos | CC BY-NC-SA |
+| HeiChole (2023) | Comparative validation of machine learning algorithms for surgical workflow and skill analysis with the HeiChole benchmark, *Med. Image Anal.* | clinical | 33 videos | research |
+| AutoLaparo / GraSP (2022/24) | AutoLaparo: a new dataset of integrated multi-tasks for image-guided surgical automation in laparoscopic hysterectomy, *Medical Image Computing and Computer Assisted Intervention (MICCAI)*<br>[Pixel-wise recognition for holistic surgical scene understanding](https://doi.org/10.1016/j.media.2025.103726), *Med. Image Anal.* | clinical | 23 h / 32.4 h | research |
+| SAR-RARP50 (2024) | [SAR-RARP50: segmentation of surgical instrumentation and action recognition on robot-assisted radical prostatectomy challenge](https://arxiv.org/abs/2401.00496), *arXiv preprint* | clinical RARP | 50 videos | CC BY-NC-SA |
+| SCARED / SCARED-C (2021/26) | [Stereo correspondence and reconstruction of endoscopic data challenge](https://arxiv.org/abs/2101.01133), *arXiv preprint*<br>[SCARED-C: Corrected camera poses for endoscopic depth estimation](https://arxiv.org/abs/2605.16628), *arXiv preprint* | ex vivo porcine | 9 subjects | research |
+| StereoMIS (2023) | Learning how to robustly estimate camera pose in endoscopic videos, *Int. J. Comput. Assist. Radiol. Surg.* | in vivo porcine + human | 16 sequences (3 porcine, 3 human subjects) | research |
+| CRCD / Expanded (2023/24) | [Comprehensive robotic cholecystectomy dataset (CRCD): integrating kinematics, pedal signals, and endoscopic videos](https://arxiv.org/abs/2312.01183), *International Symposium on Medical Robotics (ISMR)*<br>[Expanded comprehensive robotic cholecystectomy dataset (CRCD)](https://doi.org/10.1142/S2424905X25500060), *J. Med. Robot. Res.* | ex vivo porcine liver | 7 surgeons | research |
+| SutureBot (2025) | [SutureBot: a precision framework & benchmark for autonomous end-to-end suturing](https://doi.org/10.52202/085713-1788), *Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track* | benchtop suture pad | 1,890 demos | open |
+| ImitateCholec (2026) | [ImitateCholec: A multimodal dataset for long-horizon imitation learning in robotic cholecystectomy](https://doi.org/10.1038/s41597-025-06526-z), *Sci. Data* | ex vivo porcine gallbladder | ∼18k demos, 34 organs, ∼20 h | CC BY 4.0 |
+| SurgSync (2026) | [SurgSync: Time-synchronized multi-modal data collection framework and dataset for surgical robotics](https://doi.org/10.1109/ICRA57385.2026.11696277), *IEEE International Conference on Robotics and Automation (ICRA)* | mostly ex vivo | 214 instances, 13 subjects | CC BY-NC 4.0 |
+| DRENDS (2026) | [A dataset for depth in robotic endoscopy with dynamic scenarios (DRENDS)](https://doi.org/10.1038/s41597-026-07775-2), *Sci. Data* | phantom + ex vivo | 34,650 stereo frames in 54 recordings (30 phantom, 24 ex vivo), 16 fps | CC BY 4.0 |
+| Open-H-Embodiment (2026) | [Open-H-Embodiment: A large-scale dataset for enabling foundation models in medical robotics](https://arxiv.org/abs/2604.21017), *arXiv preprint* | sim / benchtop / ex vivo / in vivo / clinical | 780 h, 125,815 ep., 119 datasets | CC BY 4.0 |
+| SurgTAP-3D (2026) | [SurgTAP-3D: A large-scale cross-surgery video dataset with contact-aware 3D motion tracking](https://doi.org/10.1109/TRO.2026.3760665), *IEEE Trans. Robot.* | clinical video, robotic and manual | 520k frames, 4,549 clips, 1.4M point tracks | not yet released |
+| TACTUS (2026) | [TACTUS: unifying surgical action understanding in time and space](https://arxiv.org/abs/2611.31956), *arXiv preprint* | annotation of clinical, training, and ex vivo video from five public sources | 141 videos, 22,995 clips, 2.9M frames | per source (annotations public) |
+
+#### General robotics, for contrast
+
+| Dataset | Paper | Setting | Scale | Licence |
+|---|---|---|---|---|
+| Open X-Embodiment (2024); DROID (2024) | Open X-Embodiment: robotic learning datasets and RT-X models, *IEEE International Conference on Robotics and Automation (ICRA)*<br>DROID: a large-scale in-the-wild robot manipulation dataset, *Robotics: Science and Systems (RSS)* | tabletop manipulation | >1M ep.; 76k ep. | CC BY 4.0 |
+| AgiBot World (2025); FuSe; REASSEMBLE | [AgiBot World Colosseo: a large-scale manipulation platform for scalable and intelligent embodied systems](https://doi.org/10.1109/IROS60139.2025.11247088), *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*<br>[Beyond sight: finetuning generalist robot policies with heterogeneous sensors via language grounding (FuSe)](https://doi.org/10.1109/ICRA55743.2025.11127987), *IEEE International Conference on Robotics and Automation (ICRA)*<br>[REASSEMBLE: a multimodal dataset for contact-rich robotic assembly and disassembly](https://arxiv.org/abs/2502.05086), *arXiv preprint* | manipulation, assembly | 1M+ traj., ∼3k h (AgiBot) | open |
+<!-- END:datasets -->
+
+## Related reviews
+
+Other reviews and surveys of the topic, as compared in Supplementary Table 1 of the article.
+
+<!-- BEGIN:reviews -->
+| Review | Paper | Scope |
+|---|---|---|
+| Oh et al. 2026, narrative review | Physical AI goes to the operating room: are we ready for the Surgical Data Factory?, *Ann. Surg. Treat. Res.* | measurement infrastructure as the bottleneck for physical AI in surgery; the operating room as a Surgical Data Factory (capture, structuring, use) with a five-step agenda and governance |
+| Maier-Hein et al. 2022, review | Surgical data science – from concepts toward clinical translation, *Med. Image Anal.* | surgical data science: infrastructure for data acquisition and sharing, annotation, analytics, and clinical translation, with a list of public surgical data repositories |
+| Schmidgall et al. 2025, Review | [Will your next surgeon be a robot? Autonomy and AI in robotic surgery](https://doi.org/10.1126/scirobotics.adt0187), *Sci. Robot.* | evolution of robotic surgery and learning-based autonomy through simulation, reinforcement learning, and imitation learning |
+| Blanco Velázquez et al. 2026, narrative review | [Autonomous robotic surgery, surgical video and world models: what the surgeon needs to know about the next computational layer of the operating theatre](https://doi.org/10.1007/s11701-026-04000-5), *J. Robot. Surg.* | surgical video, world models, and autonomy explained for surgeons; three classes of model (action-conditioned world models, generative video models, models coupled to a control policy); evaluation by surgeons and regulation; 13 sources on surgical world models, searched to July 2026 |
+| Khan et al. 2027 (online December 2026), narrative review | [From foundation models to the operating room: what surgeons need to know about embodied autonomous robots](https://doi.org/10.1007/s11701-026-04374-6), *J. Robot. Surg.* | embodied autonomous robots explained for surgeons; vision–language–action and world action models in a glossary; 13 studies of surgical task execution grouped by test setting, none in patients; FDA documents of 2026; five questions for appraising a study, searched to November 2026 |
+| Shahid et al. 2026, systematic review | [Applications of reinforcement learning for autonomous surgical robotics: a systematic review](https://doi.org/10.3390/biomimetics11080577), *Biomimetics* | reinforcement learning for autonomous surgical robotics, with model-based learning and world models noted as emerging |
+| Ba et al. 2026, survey | [A survey of artificial intelligence in endoscopic surgery workflow: from perception to surgical support](https://doi.org/10.24963/ijcai.2026/862), *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-26)* | AI across the endoscopic surgical workflow, from perception to action-conditioned world models, with an overview of public datasets |
+| Gong and Bang 2026, protocol of a systematic review | [World models in gastrointestinal endoscopy and abdominal surgery: a protocol of systematic review](https://doi.org/10.1371/journal.pone.0363736), *PLoS One* | planned systematic review of world models in gastrointestinal endoscopy and abdominal surgery, with six databases and arXiv searched from 2018 and appraisal of reporting and risk of bias; no results yet |
+| Huang et al. 2026, survey | [Surgical video generation from diffusion to world models: a survey](https://doi.org/10.1109/IPPR71539.2026.11827240), *International Conference on Intelligent Perception and Pattern Recognition (IPPR)* | surgical video generators classified by technique, kinematics and action conditioning included; absence of force and deformation modelling named as a limit |
+| Mei et al. 2026, survey | [Robotic video world models: a survey of applications, research challenges, future directions](https://arxiv.org/abs/2601.07823), *arXiv preprint* | robot video world models organized by application |
+| Wang et al. 2026, survey | [World action models: the next frontier in embodied AI](https://arxiv.org/abs/2605.12090), *arXiv preprint* | world–action models in embodied AI |
+| Qazi et al. 2025, review | [Beyond generative AI: world models for clinical prediction, counterfactuals, and planning](https://arxiv.org/abs/2511.16333), *arXiv preprint* | world models in healthcare, robotic surgery one of three domains; capability criteria from temporal prediction to planning; weak interventional validation named as a gap |
+| Fan et al. 2026, narrative review | [Medical world models in healthcare: capabilities, evidence, and trustworthy clinical translation](https://arxiv.org/abs/2607.25242), *arXiv preprint* | medical world models across six application domains, with surgical world models and Open-H-Embodiment tabulated by data and capability level; evidence needed for clinical claims |
+| Waisberg and Guarnieri 2026, Letter (read in abstract) | [World foundation models and agentic AI in medicine: physiological simulation, digital twins, and clinical decision-making](https://doi.org/10.1007/s10439-026-04445-7), *Ann. Biomed. Eng.* | world foundation models in medicine; identifiability as the constraint, since a simulator learned from observational clinical records inherits the treatment policies that generated them; what validation would require |
+<!-- END:reviews -->
+
+## Data and files
+
+| Path | Content | In the article |
+|---|---|---|
+| `tables/table1_physics_simulators.tex` | Physics-based surgical simulators | Supplementary Table 4 |
+| `tables/table2_surgical_world_models.tex` | Surgical world models and conditioned video generation models, on the role map | Supplementary Table 6 |
+| `tables/table3_datasets.tex` | Public surgical datasets and the channels a training simulator requires | Supplementary Table 7 |
+| `tables/table4_schema_tiers.tex` | Channels of a simulation-grade episode by acquisition setting | Supplementary Table 8 |
+| `governance/table_S5_governance_checklist.md` | Governance checklist | Supplementary Table 9 |
+| `tables/requirement_items.csv`, `tables/requirement_items.md` | What the source of every row reports under R1 to R6, item by item, with the page of the version read; definitions and recording rules | Supplementary Data 1 |
+| `schema/episode_schema.json` | Episode schema: field names, data types, units, minimum rates, synchronization tolerances, and the value source of each channel | Supplementary Data 2 |
+| `tables/related_reviews.tex` | Other reviews of the topic | Supplementary Table 1 |
+| `references/references.bib` | Bibliography of the tables | |
+| `scripts/build_paper_list.py` | Builds the lists of this README from the tables and the bibliography | |
+| `scripts/*open_h*.py`, `scripts/gate2_power.py` | Audits of the public Open-H-Embodiment metadata and a sample-size calculation used in the article | |
+
+The figures of the article and its full Supplementary Information will be added here when the article is published.
+
+The file names and the internal labels of the tables (S1 to S5, Supplementary Files S1 and S2) are those used while the article was written, and they are kept so that links and scripts keep working. The right-hand column gives the number of each item in the article.
+
+## Updates and contributions
+
+The requirements, the items, and the roles are the fixed criteria of the article. New systems and datasets are read against them and added to the tables with their date, and every change is recorded in [`CHANGELOG.md`](CHANGELOG.md).
+
+Suggestions are welcome as an [issue](../../issues/new/choose) or a pull request. A suggested system needs a citable source (paper, preprint, or technical report) whose full text is available. Before a row is added, its full text is read and its requirement items are recorded with the page of the source, in the same way as the existing rows; see [`CONTRIBUTING.md`](CONTRIBUTING.md). After a change to a table or to the bibliography, run `python3 scripts/build_paper_list.py` to rebuild the lists above.
 
 ## Citation
 
-Please cite the article. A full reference will be added here on publication.
+If this repository is useful to you, please cite the article. The full reference, with its DOI, will replace the entry below on publication.
+
+```bibtex
+@misc{kim2026surgicalworldmodels,
+  author = {Kim, Kyungwon and Oh, Namkee and Jung, Kyu-Hwan},
+  title  = {World models as training simulators for surgical robots},
+  year   = {2026},
+  note   = {Review article. Companion repository: https://github.com/KyleKWKim/surgical-world-model-tables}
+}
+```
 
 ## Licence
 
-Text, tables, figures, and the schema are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Numbers in the tables are as reported by the cited sources; ratings and assessments are the authors'.
+Text, tables, figures, and the schema are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Numbers in the tables are as reported by the cited sources; the grouping of the items under the requirements and the assignment of roles are the authors'.
 
 ## Contact
 
