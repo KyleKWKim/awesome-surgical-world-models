@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the review article. The full reference will be added on publication."
-title: "Surgical World Models as Training Simulators: literature tables, requirement items, and episode schema"
+title: "Awesome Surgical World Models: literature tables, requirement items, and episode schema"
 type: dataset
 authors:
   - family-names: Kim
@@ -9,7 +9,7 @@ authors:
     given-names: Namkee
   - family-names: Jung
     given-names: Kyu-Hwan
-repository-code: "https://github.com/KyleKWKim/surgical-world-model-tables"
+repository-code: "https://github.com/KyleKWKim/awesome-surgical-world-models"
 license: CC-BY-4.0
 keywords:
   - surgical robotics

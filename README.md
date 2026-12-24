@@ -1,4 +1,4 @@
-# Surgical World Models as Training Simulators
+# Awesome Surgical World Models
 
 A curated, maintained list of **surgical world models, physics-based surgical simulators, and public surgical datasets**, read against what a training simulator for surgical robots has to provide. It is the companion repository of the review article
 
@@ -257,7 +257,7 @@ If this repository is useful to you, please cite the article. The full reference
   author = {Kim, Kyungwon and Oh, Namkee and Jung, Kyu-Hwan},
   title  = {World models as training simulators for surgical robots},
   year   = {2026},
-  note   = {Review article. Companion repository: https://github.com/KyleKWKim/surgical-world-model-tables}
+  note   = {Review article. Companion repository: https://github.com/KyleKWKim/awesome-surgical-world-models}
 }
 ```
 

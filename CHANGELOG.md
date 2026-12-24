@@ -2,6 +2,10 @@
 
 Additions and corrections to the literature tables, the role map, and the schema, newest first.
 
+## 2026-12-18 (repository renamed)
+
+- The repository is renamed from `surgical-world-model-tables` to `awesome-surgical-world-models`; GitHub forwards the old address. The README title and `CITATION.cff` use the new name. No other file changes.
+
 ## 2026-12-18 (public companion repository)
 
 - **No row, value, or count changes.** The tables, the requirement items, and the schema are those of the article as submitted (manuscript commit da79b6f, which reads this repository at ba6844a).
