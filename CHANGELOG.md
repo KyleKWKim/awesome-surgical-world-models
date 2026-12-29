@@ -2,6 +2,11 @@
 
 Additions and corrections to the literature tables, the role map, and the schema, newest first.
 
+## 2026-12-29 (force recorded on tissue and on phantoms)
+
+- **S3 note, correction.** The note said that no recording of force on ex vivo tissue was public. The raw-chicken recordings of Yang et al. (J. Med. Robot. Res. 9, 2440008; Zenodo 21041361, CC BY 4.0, 40 files) are: stereo video, set-point and measured state of one dVRK arm, and force. They were made to estimate force and stay outside the table, which lists datasets used for world models or policy learning. The paper was read in full and two files were read in full.
+- **S3, one row added.** Scheikl et al. (IEEE Robot. Autom. Lett. 9, 5338-5345; Zenodo 12625709, CC BY 4.0), demonstrations used to train policies, with a six-axis wrench in all four real-robot tasks. Force is partial, because neither the paper nor the release states where it was measured. 400 recordings counted in the release (250, 50, 50, and 50).
+
 ## 2026-12-18 (repository renamed)
 
 - The repository is renamed from `surgical-world-model-tables` to `awesome-surgical-world-models`; GitHub forwards the old address. The README title and `CITATION.cff` use the new name. No other file changes.
