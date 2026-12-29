@@ -21,7 +21,7 @@ Every system listed here was read in its full text and recorded item by item, wi
 
 ## The article in brief
 
-A surgical robot learning autonomous behaviour encounters states beyond recorded demonstrations and cannot explore them in patients. World models predict how a scene responds to actions and could serve as training simulators. Those learned from surgical recordings reproduce endoscopic appearance, yet none has produced a policy transferred to hardware. Judged against six requirements, public recordings lack realized actions, failure transitions, tissue response, and outcomes, so simulator safety remains unverified.
+A surgical robot learning autonomous behaviour encounters states beyond recorded demonstrations and cannot explore them in patients. World models predict how a scene responds to actions and could serve as training simulators. Those learned from surgical recordings reproduce endoscopic appearance, yet none has produced a policy transferred to hardware. Judged against six requirements, these recordings lack realized actions, failure transitions, tissue response, and outcomes, so simulator safety remains unverified.
 
 The article uses *world model* in a narrow sense: a learned model that takes the current state and an action the policy can choose, in the action space of the robot, and predicts the next state. It also acknowledges that the term is widely used for video generation models conditioned on text or on no control signal, and the lists below include those models under the input each one takes.
 
@@ -71,7 +71,7 @@ Marks in the role column: † augmentation for perception models, not for robot 
 | System | Paper | Conditioning | Role |
 |---|---|---|---|
 | VISAGE (2024) | [VISAGE: video synthesis using action graphs for surgery](https://doi.org/10.1007/978-3-031-77610-6_14), *MICCAI 2024 Workshop on Embodied AI and Robotics for HealTHcare (EARTH)* | action-triplet graph | (b)† |
-| SurgSora (2025) | [SurgSora: decoupled RGBD-flow diffusion model for controllable surgical video generation](https://arxiv.org/abs/2412.14018), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | user trajectory → optical flow | (b)† |
+| SurgSora (2025) | [SurgSora: object-aware diffusion model for controllable surgical video generation](https://arxiv.org/abs/2412.14018), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | user trajectory → optical flow | (b)† |
 | HieraSurg (2025) | [HieraSurg: hierarchy-aware diffusion model for surgical video generation](https://arxiv.org/abs/2506.21287), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | phase + triplet → panoptic seg. | (b)† |
 | SG2VID (2025) | [SG2VID: scene graphs enable fine-grained control for video synthesis](https://arxiv.org/abs/2506.03082), *Medical Image Computing and Computer Assisted Intervention (MICCAI)* | scene graph | (b)† |
 | SurgWM (2025) | [Surgical vision world model](https://doi.org/10.1007/978-3-032-08009-7_1), *Data Engineering in Medical Imaging (DEMI), MICCAI 2025 Workshop* | latent action | – |
